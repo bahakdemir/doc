@@ -1,0 +1,4 @@
+TABLE I MODULATION TYPES
+
+Frequency Modulation (FM)	Phase Modulation (PM)
+Sawtooth Upchirp Sawtooth Downchirp Stepped Upchirp Stepped Downchirp Sinusoidal NFLM-Taylor	Barker Hadamard P1 T1

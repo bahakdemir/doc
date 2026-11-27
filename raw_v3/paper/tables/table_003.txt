@@ -1,0 +1,13 @@
+TABLE III CONFUSION MATRIX FOR 0 DB SNR
+
+❳❳❳❳❳❳❳❳ True Predicted	Sawtooth Up	Sawtooth Down	Stepped Up	Stepped Down	Sin	NFLM-Taylor	Barker	Hadamard	P1	T1
+Sawtooth Up	143	0	1	0	1	5	0	0	0	0
+Sawtooth Down	0	148	0	1	1	0	0	0	0	0
+Stepped Up	0	0	148	2	0	0	0	0	0	0
+Stepped Down	0	0	0	150	0	0	0	0	0	0
+Sin	0	0	0	1	149	0	0	0	0	0
+NFLM-Taylor	6	0	2	0	0	142	0	0	0	0
+Barker	0	0	0	0	0	0	63	45	39	3
+Hadamard	0	0	0	0	0	0	16	103	30	1
+P1	0	0	0	0	0	0	27	39	78	5
+T1	0	0	0	0	0	0	15	17	21	97

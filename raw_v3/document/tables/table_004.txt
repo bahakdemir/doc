@@ -1,0 +1,9 @@
+TABLE IV PARAMETERS OF THE RADARS
+
+Parameter	Victim	Interference 1	Interference 2
+Start Frequency (GHz)	77.0	77.0	77.0
+Frequency Slope (MHz/µs)	23.995	9.994	25.0
+Chirps per Frame	128	128	32
+Frame Periodicity (ms)	5.0	10.0	100.0
+ADC Samples	1024	-	-
+Sampling Rate (ksps)	40000	-	-

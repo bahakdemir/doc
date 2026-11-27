@@ -1,0 +1,442 @@
+{
+  "schema_version": 2,
+  "script_version": "3.0.0",
+  "source_pdf": "paper.pdf",
+  "source_pdf_sha256": "9a2803d2625a7385c70a3abdbbf4ca22a47cc34f267379733fbb8abc31df34b4",
+  "pdf_pages": 5,
+  "document_inputs": [
+    "local_pdf"
+  ],
+  "settings": {
+    "device": "cuda",
+    "threads": 4,
+    "document_profile": {
+      "requested": "paper",
+      "applied": "paper",
+      "reason": "manual_override"
+    },
+    "ocr_mode": "off",
+    "ocr_enabled": false,
+    "ocr_decision_reason": "manual_off",
+    "chunk": {
+      "requested": "auto",
+      "page_cap": null,
+      "estimated_full_working_bytes": 91692769,
+      "heuristic_budget_bytes": 1610612736,
+      "available_ram_bytes": 23594889216,
+      "available_cuda_bytes_if_initialized": 7424770048,
+      "estimate_method": "page_pixels_at_scale_2_working_copies_plus_text_and_raster_density",
+      "reason": "within_estimated_budget",
+      "reused_ranges": 0,
+      "ranges": [
+        {
+          "start": 1,
+          "end": 5,
+          "ocr_enabled": false,
+          "ocr_reason": "manual_off",
+          "ocr_candidate_pages": [],
+          "bytes": 4586252,
+          "sha256": "59ea4a4910ed11a803c9f872f86455a9485c8fe31ad4ec6aa5b196c2cd7aa86c",
+          "timings": {
+            "runtime_import_seconds": 1.596800007064303e-05,
+            "model_initialization_seconds": 0.0,
+            "converter_reused": true,
+            "conversion_seconds": 8.896562144999962,
+            "checkpoint_export_seconds": 0.08901395700013381
+          },
+          "namespace": null
+        }
+      ],
+      "memory_retries": []
+    },
+    "html_used": false,
+    "document_remote_api_used": false
+  },
+  "package_versions": {
+    "docling": "2.154.0",
+    "docling-slim": "2.154.0",
+    "docling-core": "2.108.0",
+    "docling-ibm-models": "4.0.5",
+    "docling-parse": "7.28.0",
+    "torch": "2.11.0+cu130",
+    "torchvision": "0.26.0+cu130",
+    "transformers": "5.20.2",
+    "PyMuPDF": "2.2",
+    "pylatexenc": "2.11",
+    "onnxruntime": "1.32.0",
+    "rapidocr": "3.10.0",
+    "psutil": "5.9.5"
+  },
+  "reading_order": "Docling reading order within each processed range",
+  "reference_numbers_found": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+  ],
+  "reference_numbers_by_scope": {
+    "document": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ]
+  },
+  "bibliographies": [
+    {
+      "heading": "REFERENCES",
+      "heading_id": "#/texts/98",
+      "page": 5,
+      "scope": "document",
+      "native_heading_match": true,
+      "structured_heading": true,
+      "entry_count": 14,
+      "numbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "end_page": 5
+    }
+  ],
+  "sections": [
+    {
+      "item_id": "#/texts/1",
+      "text": "A Complete Framework of Radar Pulse Detection and Modulation Classification for Cognitive EW",
+      "page": 1,
+      "depth": 1,
+      "scope": "document",
+      "appendix": false
+    },
+    {
+      "item_id": "#/texts/6",
+      "text": "I. INTRODUCTION",
+      "page": 1,
+      "depth": 1,
+      "scope": "document",
+      "appendix": false
+    },
+    {
+      "item_id": "#/texts/15",
+      "text": "II. PROBLEM DESCRIPTION",
+      "page": 2,
+      "depth": 1,
+      "scope": "document",
+      "appendix": false
+    },
+    {
+      "item_id": "#/texts/31",
+      "text": "III. METHODS",
+      "page": 2,
+      "depth": 1,
+      "scope": "document",
+      "appendix": false
+    },
+    {
+      "item_id": "#/texts/33",
+      "text": "A. Pulse Detection",
+      "page": 2,
+      "depth": 1,
+      "scope": "document",
+      "appendix": false
+    },
+    {
+      "item_id": "#/texts/38",
+      "text": "B. Pulse Classification",
+      "page": 2,
+      "depth": 1,
+      "scope": "document",
+      "appendix": false
+    },
+    {
+      "item_id": "#/texts/41",
+      "text": "IV. EXPERIMENTS",
+      "page": 2,
+      "depth": 1,
+      "scope": "document",
+      "appendix": false
+    },
+    {
+      "item_id": "#/texts/43",
+      "text": "A. Dataset",
+      "page": 2,
+      "depth": 1,
+      "scope": "document",
+      "appendix": false
+    },
+    {
+      "item_id": "#/texts/82",
+      "text": "B. Simulations",
+      "page": 3,
+      "depth": 1,
+      "scope": "document",
+      "appendix": false
+    },
+    {
+      "item_id": "#/texts/92",
+      "text": "TABLE V",
+      "page": 5,
+      "depth": 1,
+      "scope": "document",
+      "appendix": false
+    },
+    {
+      "item_id": "#/texts/93",
+      "text": "CLASSIFICATION ACCURACIES UNDER DIFFERENT SNR IN TRAIN AND",
+      "page": 5,
+      "depth": 1,
+      "scope": "document",
+      "appendix": false
+    },
+    {
+      "item_id": "#/texts/96",
+      "text": "V. CONCLUSION",
+      "page": 5,
+      "depth": 1,
+      "scope": "document",
+      "appendix": false
+    }
+  ],
+  "items": [
+    {
+      "kind": "figure",
+      "item_id": "#/pictures/0",
+      "path": "figures/fig_001.png",
+      "caption": "Fig. 1. Proposed complete framework for radar pulse detection and classification.",
+      "notes": "",
+      "locations": [
+        {
+          "page": 2,
+          "bbox": [
+            47.29185910871365,
+            362.5856018066406,
+            291.26757284382046,
+            461.96136474609375
+          ]
+        }
+      ],
+      "review_required": true,
+      "sha256": "56c41b6d1c8d627cdf596db4ddb734e6c99598a43e9cd65dd240d26dd83638d7",
+      "placeholder_char_offset": 6409
+    },
+    {
+      "kind": "equation",
+      "id": "eq_001",
+      "item_id": "#/texts/35",
+      "locations": [
+        {
+          "page": 2,
+          "bbox": [
+            77.1779686,
+            696.27954456,
+            261.64080838999996,
+            718.357303
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model",
+      "exported_latex": "S T F T ( t ^ { ^ { \\prime } } , w ) = \\int _ { t } [ f ( t ) \\cdot W ( t - t ^ { ^ { \\prime } } ) ] \\cdot e ^ { - j 2 \\pi w t }",
+      "native_reliable_for_reconciliation": true,
+      "native_text": "ST F T (t′ , w) = ∫ t [f(t) · W (t - t′ )] · e-j2πwt",
+      "raw_model_latex": "S T F T ( t ^ { ^ { \\prime } } , w ) = \\int _ { t } [ f ( t ) \\cdot W ( t - t ^ { ^ { \\prime } } ) ] \\cdot e ^ { - j 2 \\pi w t }",
+      "native_glyph_agreement_before_reconciliation": 0.9412,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "figure",
+      "item_id": "#/pictures/1",
+      "path": "figures/fig_002.png",
+      "caption": "Fig. 2. Convolutional neural network structure used in complete framework. Model consists of three convolutional layers and class probabilities are provided after softmax. Numbers on convolutional filters denote the number of convolutional filters.",
+      "notes": "",
+      "locations": [
+        {
+          "page": 3,
+          "bbox": [
+            56.43612289428711,
+            82.64321899414062,
+            536.9290161132812,
+            222.95798200000002
+          ],
+          "panel_count": 24
+        }
+      ],
+      "review_required": true,
+      "sha256": "10c0636dac5808dd662a20ff45cf060acfa050a2648cf91c01c1eb525f1ab698",
+      "placeholder_char_offset": 10461
+    },
+    {
+      "kind": "figure",
+      "item_id": "#/pictures/2",
+      "path": "figures/fig_003.png",
+      "caption": "Fig. 3. Examples of all modulations under different SNR. Modulation types are in the order given in Table I from up to bottom while SNR values are -10, 0 and 10 dB from left to right.",
+      "notes": "",
+      "locations": [
+        {
+          "page": 3,
+          "bbox": [
+            117.83625030517578,
+            258.3074951171875,
+            220.80406188964844,
+            668.603582
+          ],
+          "panel_count": 30
+        }
+      ],
+      "review_required": true,
+      "sha256": "a8a244e3d2e785f1de210128925aebb3ebc51fb5360a36f1d633b1ac5f605c25",
+      "placeholder_char_offset": 10971
+    },
+    {
+      "kind": "table",
+      "item_id": "#/tables/0",
+      "path": "tables/table_001.txt",
+      "caption": "TABLE I MODULATION TYPES",
+      "rows": 1,
+      "columns": 2,
+      "notes": "",
+      "native_baseline_rows_restored": 0,
+      "locations": [
+        {
+          "page": 3,
+          "bbox": [
+            309.36168996106863,
+            288.2585144042969,
+            540.9654747326742,
+            372.7366027832031
+          ]
+        }
+      ],
+      "review_required": true,
+      "sha256": "56a1aaf9aa41afbca2be815a3929037b6f1541d4f3afecb55aec7e35357fba86",
+      "placeholder_char_offset": 11179
+    },
+    {
+      "kind": "table",
+      "item_id": "#/tables/1",
+      "path": "tables/table_002.txt",
+      "caption": "TABLE II CONFUSION MATRIX FOR -10 DB SNR",
+      "rows": 10,
+      "columns": 11,
+      "notes": "",
+      "native_baseline_rows_restored": 0,
+      "locations": [
+        {
+          "page": 4,
+          "bbox": [
+            51.126795660697375,
+            111.55530548095703,
+            543.8019676403072,
+            226.90631103515625
+          ]
+        }
+      ],
+      "review_required": true,
+      "sha256": "fcaf01aa7b0e3b03548deffe8c33a6805e858118d79e58d29fcfab2627508088",
+      "placeholder_char_offset": 12656
+    },
+    {
+      "kind": "table",
+      "item_id": "#/tables/2",
+      "path": "tables/table_003.txt",
+      "caption": "TABLE III CONFUSION MATRIX FOR 0 DB SNR",
+      "rows": 10,
+      "columns": 11,
+      "notes": "",
+      "native_baseline_rows_restored": 0,
+      "locations": [
+        {
+          "page": 4,
+          "bbox": [
+            51.17280927619679,
+            266.1094665527344,
+            543.6893832417943,
+            381.34637451171875
+          ]
+        }
+      ],
+      "review_required": true,
+      "sha256": "2cae4f172b3816653ddd0bbf9ef5f92ba43013a656ab6fdf5011bb5944005a80",
+      "placeholder_char_offset": 12680
+    },
+    {
+      "kind": "table",
+      "item_id": "#/tables/3",
+      "path": "tables/table_004.txt",
+      "caption": "TABLE IV CONFUSION MATRIX FOR 10 DB SNR",
+      "rows": 10,
+      "columns": 11,
+      "notes": "",
+      "native_baseline_rows_restored": 0,
+      "locations": [
+        {
+          "page": 4,
+          "bbox": [
+            47.89190667530035,
+            420.3609924316406,
+            546.8078552655726,
+            535.5947875976562
+          ]
+        }
+      ],
+      "review_required": true,
+      "sha256": "d3cd40bcf1e8d7192f28b9de0c3dd1251c9ba8a1cc0fb56d6378c6eea6bdc10e",
+      "placeholder_char_offset": 12704
+    },
+    {
+      "kind": "table",
+      "item_id": "#/tables/4",
+      "path": "tables/table_005.txt",
+      "caption": "TEST",
+      "rows": 9,
+      "columns": 3,
+      "notes": "",
+      "native_baseline_rows_restored": 0,
+      "locations": [
+        {
+          "page": 5,
+          "bbox": [
+            105.28142284674934,
+            121.95133972167969,
+            232.38416471852554,
+            242.8363037109375
+          ]
+        }
+      ],
+      "review_required": true,
+      "sha256": "baab98a2bf3ccba9bdd94a507307514f59547f493ceec007a5c005228d0752b8",
+      "placeholder_char_offset": 14463
+    }
+  ]
+}

@@ -1,0 +1,959 @@
+{
+  "schema_version": 2,
+  "script_version": "3.0.0",
+  "source_pdf": "document.pdf",
+  "source_pdf_sha256": "a1da84a2461630244758c46a9fb5b61c6424ef408fc84e0ce3b924a1aa1547bc",
+  "pdf_pages": 11,
+  "document_inputs": [
+    "local_pdf"
+  ],
+  "settings": {
+    "device": "cuda",
+    "threads": 4,
+    "document_profile": {
+      "requested": "paper",
+      "applied": "paper",
+      "reason": "manual_override"
+    },
+    "ocr_mode": "off",
+    "ocr_enabled": false,
+    "ocr_decision_reason": "manual_off",
+    "chunk": {
+      "requested": "auto",
+      "page_cap": null,
+      "estimated_full_working_bytes": 204231619,
+      "heuristic_budget_bytes": 1610612736,
+      "available_ram_bytes": 26219528192,
+      "available_cuda_bytes_if_initialized": null,
+      "estimate_method": "page_pixels_at_scale_2_working_copies_plus_text_and_raster_density",
+      "reason": "within_estimated_budget",
+      "reused_ranges": 0,
+      "ranges": [
+        {
+          "start": 1,
+          "end": 11,
+          "ocr_enabled": false,
+          "ocr_reason": "manual_off",
+          "ocr_candidate_pages": [],
+          "bytes": 12063495,
+          "sha256": "cfa4712d95a00b3ff787ac72b96856654b4c4cf6c31424ff7cc92912a2c478cb",
+          "timings": {
+            "runtime_import_seconds": 3.831810522000069,
+            "model_initialization_seconds": 9.787368971000205,
+            "converter_reused": false,
+            "conversion_seconds": 31.90052234099994,
+            "checkpoint_export_seconds": 0.1273078879996774
+          },
+          "namespace": null
+        }
+      ],
+      "memory_retries": []
+    },
+    "html_used": false,
+    "document_remote_api_used": false
+  },
+  "package_versions": {
+    "docling": "2.154.0",
+    "docling-slim": "2.154.0",
+    "docling-core": "2.108.0",
+    "docling-ibm-models": "4.0.5",
+    "docling-parse": "7.28.0",
+    "torch": "2.11.0+cu130",
+    "torchvision": "0.26.0+cu130",
+    "transformers": "5.20.2",
+    "PyMuPDF": "2.2",
+    "pylatexenc": "2.11",
+    "onnxruntime": "1.32.0",
+    "rapidocr": "3.10.0",
+    "psutil": "5.9.5"
+  },
+  "reading_order": "Docling reading order within each processed range",
+  "reference_numbers_found": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25
+  ],
+  "reference_numbers_by_scope": {
+    "document": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25
+    ]
+  },
+  "bibliographies": [
+    {
+      "heading": "REFERENCES",
+      "heading_id": "#/texts/128",
+      "page": 10,
+      "scope": "document",
+      "native_heading_match": true,
+      "structured_heading": true,
+      "entry_count": 25,
+      "numbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25
+      ],
+      "end_page": 10
+    }
+  ],
+  "sections": [
+    {
+      "item_id": "#/texts/1",
+      "text": "RIMformer: An End-to-End Transformer for FMCW Radar Interference Mitigation",
+      "page": 1,
+      "depth": 1,
+      "scope": "document",
+      "appendix": false
+    },
+    {
+      "item_id": "#/texts/5",
+      "text": "I. INTRODUCTION",
+      "page": 1,
+      "depth": 1,
+      "scope": "document",
+      "appendix": false
+    },
+    {
+      "item_id": "#/texts/24",
+      "text": "II. METHODOLOGY",
+      "page": 2,
+      "depth": 1,
+      "scope": "document",
+      "appendix": false
+    },
+    {
+      "item_id": "#/texts/25",
+      "text": "A. FMCW Radar Interference",
+      "page": 2,
+      "depth": 1,
+      "scope": "document",
+      "appendix": false
+    },
+    {
+      "item_id": "#/texts/37",
+      "text": "B. The Proposed RIMformer",
+      "page": 3,
+      "depth": 1,
+      "scope": "document",
+      "appendix": false
+    },
+    {
+      "item_id": "#/texts/66",
+      "text": "III. NUMERICAL EXPERIMENTS",
+      "page": 5,
+      "depth": 1,
+      "scope": "document",
+      "appendix": false
+    },
+    {
+      "item_id": "#/texts/68",
+      "text": "A. Experimental Setup",
+      "page": 5,
+      "depth": 1,
+      "scope": "document",
+      "appendix": false
+    },
+    {
+      "item_id": "#/texts/76",
+      "text": "B. Ablation Studies",
+      "page": 6,
+      "depth": 1,
+      "scope": "document",
+      "appendix": false
+    },
+    {
+      "item_id": "#/texts/86",
+      "text": "C. Performance Comparison",
+      "page": 7,
+      "depth": 1,
+      "scope": "document",
+      "appendix": false
+    },
+    {
+      "item_id": "#/texts/118",
+      "text": "IV. MEASUREMENTS",
+      "page": 9,
+      "depth": 1,
+      "scope": "document",
+      "appendix": false
+    },
+    {
+      "item_id": "#/texts/124",
+      "text": "V. CONCLUSION",
+      "page": 10,
+      "depth": 1,
+      "scope": "document",
+      "appendix": false
+    },
+    {
+      "item_id": "#/texts/126",
+      "text": "VI. ACKNOWLEDGMENTS",
+      "page": 10,
+      "depth": 1,
+      "scope": "document",
+      "appendix": false
+    }
+  ],
+  "items": [
+    {
+      "kind": "figure",
+      "item_id": "#/pictures/0",
+      "path": "figures/fig_001.png",
+      "caption": "Fig. 1. Demonstration of a scenario where FMCW radar system on an UAV faces potential interference from other radars.",
+      "notes": "",
+      "locations": [
+        {
+          "page": 1,
+          "bbox": [
+            312.55242919921875,
+            184.57557678222656,
+            561.6591186523438,
+            336.7814649
+          ],
+          "panel_count": 1
+        }
+      ],
+      "review_required": true,
+      "sha256": "252db8abe28e7de28a29638c18bb433a53627c2ae66819d16433766f085b6e9d",
+      "placeholder_char_offset": 3095
+    },
+    {
+      "kind": "figure",
+      "item_id": "#/pictures/1",
+      "path": "figures/fig_002.png",
+      "caption": "Fig. 2. Chirp signals from other FMCW radars that are contained in the same frequency band are received, which cause the pulse-like interference in the time domain.",
+      "notes": "",
+      "locations": [
+        {
+          "page": 2,
+          "bbox": [
+            300.9070129394531,
+            53.066375732421875,
+            574.1099853515625,
+            345.7334649
+          ],
+          "panel_count": 1
+        }
+      ],
+      "review_required": true,
+      "sha256": "57c97924a6f90ef7a4255638e5ce5db2131d7fb2cea72aa27cb6b92fe456abb1",
+      "placeholder_char_offset": 8501
+    },
+    {
+      "kind": "figure",
+      "item_id": "#/pictures/2",
+      "path": "figures/fig_003.png",
+      "caption": "Fig. 3. The RIMformer adopts a typical encoder-decoder architecture. Within the decoders, the initial signal serves as the query, while the encoding outcome functions are the key and values. The results obtained from the decoders are amalgamated to form the ultimate output, which mirrors the shape of the input time-domain signal. Both the encoders and decoders exhibit identical structures, featuring key components such as dual multi-head self-attention mechanisms, feedforward mechanisms, and convolutional blocks.",
+      "notes": "",
+      "locations": [
+        {
+          "page": 3,
+          "bbox": [
+            46.45820617675781,
+            52.931819915771484,
+            565.3875732421875,
+            347.5194649
+          ],
+          "panel_count": 1
+        }
+      ],
+      "review_required": true,
+      "sha256": "27e297c7f74d3ec41f11bbb8a0f1d160e5f692d83f83c424746a699f61a5f8ba",
+      "placeholder_char_offset": 10191
+    },
+    {
+      "kind": "equation",
+      "id": "eq_001",
+      "item_id": "#/texts/29",
+      "locations": [
+        {
+          "page": 3,
+          "bbox": [
+            64.448,
+            434.190496,
+            300.0223916,
+            457.37311012276655
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model",
+      "exported_latex": "s _ { T } \\left ( t \\right ) = A _ { T } \\exp \\left \\{ j 2 \\pi \\left ( f _ { 0 } t + \\frac { K } { 2 } t ^ { 2 } \\right ) \\right \\} , \\ 0 < t < T \\quad ( 1 )",
+      "native_reliable_for_reconciliation": false,
+      "native_text": null,
+      "raw_model_latex": "s _ { T } \\left ( t \\right ) = A _ { T } \\exp \\left \\{ j 2 \\pi \\left ( f _ { 0 } t + \\frac { K } { 2 } t ^ { 2 } \\right ) \\right \\} , \\ 0 < t < T \\quad ( 1 )",
+      "native_glyph_agreement_before_reconciliation": null,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_002",
+      "item_id": "#/texts/31",
+      "locations": [
+        {
+          "page": 3,
+          "bbox": [
+            66.14699999999999,
+            528.7234959999998,
+            300.0223916,
+            551.9051101227666
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model",
+      "exported_latex": "s _ { r } ( t ) = A _ { r } \\exp \\left \\{ j 2 \\pi \\left ( f _ { 0 } ( t - \\tau ) + \\frac { K } { 2 } ( t - \\tau ) ^ { 2 } \\right ) \\right \\}",
+      "native_reliable_for_reconciliation": false,
+      "native_text": null,
+      "raw_model_latex": "s _ { r } ( t ) = A _ { r } \\exp \\left \\{ j 2 \\pi \\left ( f _ { 0 } ( t - \\tau ) + \\frac { K } { 2 } ( t - \\tau ) ^ { 2 } \\right ) \\right \\}",
+      "native_glyph_agreement_before_reconciliation": null,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_003",
+      "item_id": "#/texts/33",
+      "locations": [
+        {
+          "page": 3,
+          "bbox": [
+            98.47599999999997,
+            659.9188945999999,
+            300.02239159999993,
+            672.5894732674351
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model",
+      "exported_latex": "\\hat { s } ( t ) = \\operatorname{LPF} \\left \\{ [ s _ { r } ( t ) + s _ { \\text {int} } \\left ( t \\right ) ] \\cdot s _ { T } ^ { * } ( t ) \\right \\} \\tag{3}",
+      "native_reliable_for_reconciliation": true,
+      "native_text": "ˆ s(t) = LPF {[sr(t) + sint (t)] · s∗T (t)} (3)",
+      "raw_model_latex": "\\hat { s } ( t ) = L P F \\left \\{ [ s _ { r } ( t ) + s _ { \\text {int} } \\left ( t \\right ) ] \\cdot s _ { T } ^ { * } ( t ) \\right \\}",
+      "native_glyph_agreement_before_reconciliation": 0.9667,
+      "glyph_corrections": [
+        {
+          "before": "(3)",
+          "after": "\\tag{3}",
+          "reason": "separate right-side native equation number"
+        }
+      ]
+    },
+    {
+      "kind": "equation",
+      "id": "eq_004",
+      "item_id": "#/texts/35",
+      "locations": [
+        {
+          "page": 3,
+          "bbox": [
+            52.22699999999994,
+            721.4648946,
+            300.02239159999993,
+            744.3622256070796
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model",
+      "exported_latex": "\\hat { s } _ { \\text {F} } \\left ( t \\right ) = \\operatorname{LPF} \\left \\{ s _ { r } ( t ) \\cdot s _ { T } ^ { * } ( t ) \\right \\} + \\operatorname{LPF} \\left \\{ s _ { \\text {int} } ( t ) \\cdot s _ { T } ^ { * } ( t ) \\right \\} + s _ { \\text {n} } \\left ( t \\right )",
+      "native_reliable_for_reconciliation": true,
+      "native_text": "ˆ sIF (t) = LPF {sr(t) · s∗T (t)} + LPF {sint(t) · s∗T (t)} + sn (t) (4)",
+      "raw_model_latex": "\\hat { s } _ { \\text {F} } \\left ( t \\right ) = L P F \\left \\{ s _ { r } ( t ) \\cdot s _ { T } ^ { * } ( t ) \\right \\} + L P F \\left \\{ s _ { \\text {int} } ( t ) \\cdot s _ { T } ^ { * } ( t ) \\right \\} + s _ { \\text {n} } \\left ( t \\right )",
+      "native_glyph_agreement_before_reconciliation": 0.9149,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "figure",
+      "item_id": "#/pictures/3",
+      "path": "figures/fig_004.png",
+      "caption": "Fig. 4. In the dual multi-head self-attention structure, the input data are split into different dimensions according to their inter-frame and intra-frame dimensions. Self-attention is then computed separately. The output is obtained by merging the two attention results and the residual.",
+      "notes": "",
+      "locations": [
+        {
+          "page": 4,
+          "bbox": [
+            62.05500030517578,
+            52.96523666381836,
+            549.943603515625,
+            255.48246490000008
+          ],
+          "panel_count": 1
+        }
+      ],
+      "review_required": true,
+      "sha256": "375eed7ca9fa7e9cd4e7feb99597571f2980d904514c15beaa269f122b79f9b8",
+      "placeholder_char_offset": 14605
+    },
+    {
+      "kind": "equation",
+      "id": "eq_005",
+      "item_id": "#/texts/45",
+      "locations": [
+        {
+          "page": 4,
+          "bbox": [
+            342.25699999999995,
+            465.3375441999998,
+            563.0363915999998,
+            474.967473267435
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model",
+      "exported_latex": "y _ { k } = x \\left [ k L \\colon ( k + 1 ) L + M \\right ] , k = 0 , 1 , 2 , \\dots , n \\tag{5}",
+      "native_reliable_for_reconciliation": true,
+      "native_text": "yk = x[kL : (k + 1)L + M], k = 0, 1, 2, . . . , n (5)",
+      "raw_model_latex": "y _ { k } = x \\left | k L \\colon ( k + 1 ) L + M \\right | , k = 0 , 1 , 2 , \\dots , n",
+      "native_glyph_agreement_before_reconciliation": 0.9231,
+      "glyph_corrections": [
+        {
+          "before": "|",
+          "after": "]",
+          "reason": "high-agreement native PDF glyph reconciliation"
+        },
+        {
+          "before": "|",
+          "after": "[",
+          "reason": "high-agreement native PDF glyph reconciliation"
+        },
+        {
+          "before": "(5)",
+          "after": "\\tag{5}",
+          "reason": "separate right-side native equation number"
+        }
+      ]
+    },
+    {
+      "kind": "equation",
+      "id": "eq_006",
+      "item_id": "#/texts/48",
+      "locations": [
+        {
+          "page": 4,
+          "bbox": [
+            325.7429999999997,
+            727.2778945999999,
+            563.0363916,
+            752.6654732674351
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model",
+      "exported_latex": "\\operatorname{Attention} ( Q , K , V ) = \\text {softmax} \\left ( \\frac { Q K ^ { T } + S ^ { r e l } } { \\sqrt { d _ { k } } } \\right ) V \\tag{6}",
+      "native_reliable_for_reconciliation": true,
+      "native_text": "Attention(Q, K, V ) = softmax ( QKT + Srel √dk ) V (6)",
+      "raw_model_latex": "A t t e n t i o n ( Q , K , V ) = \\text {softmax} \\left ( \\frac { Q K ^ { T } + S ^ { r e l } } { \\sqrt { d _ { k } } } \\right ) V \\quad ( 6 )",
+      "native_glyph_agreement_before_reconciliation": 1.0,
+      "glyph_corrections": [
+        {
+          "before": "(6)",
+          "after": "\\tag{6}",
+          "reason": "separate right-side native equation number"
+        }
+      ]
+    },
+    {
+      "kind": "figure",
+      "item_id": "#/pictures/4",
+      "path": "figures/fig_005.png",
+      "caption": "Fig. 5. Convolutional block and details of the gated linear unit (GLU).",
+      "notes": "",
+      "locations": [
+        {
+          "page": 5,
+          "bbox": [
+            58.76900100708008,
+            53.069007873535156,
+            290.218994140625,
+            189.66246490000003
+          ],
+          "panel_count": 1
+        }
+      ],
+      "review_required": true,
+      "sha256": "43e9df0ee48c28f27bd67259d20a258b93f5ef35eac6a7879a985c97e0902ce6",
+      "placeholder_char_offset": 18720
+    },
+    {
+      "kind": "equation",
+      "id": "eq_007",
+      "item_id": "#/texts/52",
+      "locations": [
+        {
+          "page": 5,
+          "bbox": [
+            56.344000000000044,
+            335.85689460000015,
+            300.02239160000005,
+            358.59922560707986
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model",
+      "exported_latex": "\\operatorname{MultiHead} ( Q , K , V ) = \\operatorname{Concat} \\left ( h e a d _ { 1 } , \\dots , h e a d _ { h } \\right ) W ^ { \\delta }",
+      "native_reliable_for_reconciliation": true,
+      "native_text": "MultiHead(Q, K, V )=Concat (head1, . . . , headh) W O (7)",
+      "raw_model_latex": "M u l t i H e a d ( Q , K , V ) = C o n c a t \\left ( h e a d _ { 1 } , \\dots , h e a d _ { h } \\right ) W ^ { \\delta }",
+      "native_glyph_agreement_before_reconciliation": 0.9367,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "equation",
+      "id": "eq_008",
+      "item_id": "#/texts/54",
+      "locations": [
+        {
+          "page": 5,
+          "bbox": [
+            102.82600000000005,
+            374.2855442000001,
+            300.0223916000001,
+            384.0303537769913
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model",
+      "exported_latex": "\\text {head} _ { i } = \\text {Attention} _ { \\text {inter} } \\left ( Q _ { i } , K _ { i } , V _ { i } \\right ) \\tag{8}",
+      "native_reliable_for_reconciliation": true,
+      "native_text": "headi =Attentioninter (Qi, Ki, Vi) (8)",
+      "raw_model_latex": "\\text {head} _ { i } = \\text {Attention} _ { \\text {inter} } \\left ( \\mathcal { Q } _ { i } , K _ { i } , V _ { i } \\right )",
+      "native_glyph_agreement_before_reconciliation": 1.0,
+      "glyph_corrections": [
+        {
+          "before": "\\mathcal { Q }",
+          "after": "Q",
+          "reason": "native Computer Modern italic glyph"
+        },
+        {
+          "before": "(8)",
+          "after": "\\tag{8}",
+          "reason": "separate right-side native equation number"
+        }
+      ]
+    },
+    {
+      "kind": "equation",
+      "id": "eq_009",
+      "item_id": "#/texts/57",
+      "locations": [
+        {
+          "page": 5,
+          "bbox": [
+            88.03700000000012,
+            598.2995442000001,
+            300.0223916000001,
+            607.1702256070797
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model",
+      "exported_latex": "\\operatorname{GLU} ( X ) = ( X * W + b ) \\otimes \\sigma ( X * V + c ) \\tag{9}",
+      "native_reliable_for_reconciliation": true,
+      "native_text": "GLU(X) = (X ∗ W + b) ⊗ σ(X ∗ V + c) (9)",
+      "raw_model_latex": "G L U ( X ) = ( X * W + b ) \\otimes \\sigma ( X * V + c )",
+      "native_glyph_agreement_before_reconciliation": 1.0,
+      "glyph_corrections": [
+        {
+          "before": "(9)",
+          "after": "\\tag{9}",
+          "reason": "separate right-side native equation number"
+        }
+      ]
+    },
+    {
+      "kind": "equation",
+      "id": "eq_010",
+      "item_id": "#/texts/59",
+      "locations": [
+        {
+          "page": 5,
+          "bbox": [
+            53.3870000000001,
+            679.7304960000001,
+            300.0226915999998,
+            744.3622256070796
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model",
+      "exported_latex": "\\tilde { Y } [ k L \\colon ( k + 1 ) L ] = \\begin{cases} \\frac { 1 } { 2 } \\left ( y _ { k - 1 } [ L \\colon L + M ] + y _ { k } [ 0 \\colon M ] \\right ) \\\\ \\oplus y _ { k } [ M \\colon L ] , & k = 1 , 2 , \\dots , n \\\\ y _ { k } [ 0 \\colon L ] , & k = 0 \\end{cases}",
+      "native_reliable_for_reconciliation": false,
+      "native_text": null,
+      "raw_model_latex": "\\tilde { Y } [ k L \\colon ( k + 1 ) L ] = \\begin{cases} \\frac { 1 } { 2 } \\left ( y _ { k - 1 } [ L \\colon L + M ] + y _ { k } [ 0 \\colon M ] \\right ) \\\\ \\oplus y _ { k } [ M \\colon L ] , & k = 1 , 2 , \\dots , n \\\\ y _ { k } [ 0 \\colon L ] , & k = 0 \\end{cases}",
+      "native_glyph_agreement_before_reconciliation": null,
+      "glyph_corrections": []
+    },
+    {
+      "kind": "table",
+      "item_id": "#/tables/0",
+      "path": "tables/table_001.txt",
+      "caption": "TABLE I SIMULATION PARAMETERS",
+      "rows": 7,
+      "columns": 5,
+      "notes": "* The amplitudes are relative values.",
+      "native_baseline_rows_restored": 4,
+      "locations": [
+        {
+          "page": 5,
+          "bbox": [
+            313.3153381347656,
+            83.04671478271484,
+            563.63623046875,
+            179.4468536376953
+          ]
+        }
+      ],
+      "review_required": true,
+      "sha256": "2bbea48341258bbadf1e971d9320bb6061bea5d2ee54170757da4d16016c5921",
+      "placeholder_char_offset": 21209
+    },
+    {
+      "kind": "equation",
+      "id": "eq_011",
+      "item_id": "#/texts/64",
+      "locations": [
+        {
+          "page": 5,
+          "bbox": [
+            319.9410000000001,
+            421.5705441999999,
+            563.0356916000001,
+            445.1531101227665
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model",
+      "exported_latex": "\\mathcal { L } _ { T \\& F } = \\frac { 1 - \\lambda } { \\sqrt { N } } \\left \\| Y - \\widetilde { Y } \\right \\| _ { 2 } + \\frac { \\lambda } { \\sqrt { N } } \\left \\| \\mathcal { F } ( Y ) - \\mathcal { F } ( \\widetilde { Y } ) \\right \\| _ { 2 } \\ ( 1 1 ) \\tag{11}",
+      "native_reliable_for_reconciliation": true,
+      "native_text": "LT &F = 1 - λ √N ∥∥∥Y - ˜ Y ∥∥∥2 + λ √N ∥∥∥F(Y ) - F(˜ Y )∥∥∥2 (11)",
+      "raw_model_latex": "\\mathcal { L } _ { T \\& F } = \\frac { 1 - \\lambda } { \\sqrt { N } } \\left \\| Y - \\widetilde { Y } \\right \\| _ { 2 } + \\frac { \\lambda } { \\sqrt { N } } \\left \\| \\mathcal { F } ( Y ) - \\mathcal { F } ( \\widetilde { Y } ) \\right \\| _ { 2 } \\ ( 1 1 )",
+      "native_glyph_agreement_before_reconciliation": 0.9412,
+      "glyph_corrections": [
+        {
+          "before": "(11)",
+          "after": "\\tag{11}",
+          "reason": "separate right-side native equation number"
+        }
+      ]
+    },
+    {
+      "kind": "equation",
+      "id": "eq_012",
+      "item_id": "#/texts/73",
+      "locations": [
+        {
+          "page": 6,
+          "bbox": [
+            93.138,
+            327.25749600000006,
+            300.0226915999999,
+            357.33104295013334
+          ]
+        }
+      ],
+      "review_required": true,
+      "transcription": "local formula recognition model",
+      "exported_latex": "\\mathrm{SINR}= 1 0 \\log 1 0 \\left ( \\frac { \\frac { 1 } { \\# \\mathcal { T } } \\sum _ { i \\in \\mathcal { T } } | s [ i ] | ^ { 2 } } { \\frac { 1 } { \\# \\mathcal { N } } \\sum _ { i \\in \\mathcal { N } } | s [ i ] | ^ { 2 } } \\right ) \\tag{12}",
+      "native_reliable_for_reconciliation": true,
+      "native_text": "SINR = 10 log 10 ( 1 #T ∑i∈T |s[i]|2 1 #N ∑i∈N |s[i]|2 ) (12)",
+      "raw_model_latex": "\\sin R = 1 0 \\log 1 0 \\left ( \\frac { \\frac { 1 } { \\# \\tau } \\sum _ { i \\in \\mathcal { T } } | s [ i ] | ^ { 2 } } { \\frac { 1 } { \\# \\mathcal { N } } \\sum _ { i \\in \\mathcal { N } } | s [ i ] | ^ { 2 } } \\right )",
+      "native_glyph_agreement_before_reconciliation": 0.9048,
+      "glyph_corrections": [
+        {
+          "before": "\\tau",
+          "after": "\\mathcal { T }",
+          "reason": "high-agreement native PDF glyph reconciliation"
+        },
+        {
+          "before": "\\sin",
+          "after": "\\mathrm{SIN}",
+          "reason": "high-agreement native PDF glyph reconciliation"
+        },
+        {
+          "before": "(12)",
+          "after": "\\tag{12}",
+          "reason": "separate right-side native equation number"
+        }
+      ]
+    },
+    {
+      "kind": "table",
+      "item_id": "#/tables/1",
+      "path": "tables/table_002.txt",
+      "caption": "TABLE II RESULTS OF ABLATION STUDIES",
+      "rows": 25,
+      "columns": 5,
+      "notes": "* To avoid the effect of utilizing the magnitudes of the values, their normalized values are used for the calculations.",
+      "native_baseline_rows_restored": 0,
+      "locations": [
+        {
+          "page": 6,
+          "bbox": [
+            313.5728454589844,
+            82.75029754638672,
+            563.8163452148438,
+            337.5220031738281
+          ]
+        }
+      ],
+      "review_required": true,
+      "sha256": "2a8f95e1d9d7f2bccdcab179ce36136731f6c189ee527e79a4e1943739e6d04c",
+      "placeholder_char_offset": 27708
+    },
+    {
+      "kind": "figure",
+      "item_id": "#/pictures/5",
+      "path": "figures/fig_006.png",
+      "caption": "Fig. 6. Changes exhibited by the MSE and SINR on the test set with increasing training epochs.",
+      "notes": "",
+      "locations": [
+        {
+          "page": 7,
+          "bbox": [
+            37.861000061035156,
+            53.07000732421875,
+            311.1249694824219,
+            267.26246490000005
+          ],
+          "panel_count": 1
+        }
+      ],
+      "review_required": true,
+      "sha256": "6eb3b3e0a56d219c25e54a019710d7cda375c1e7f6395a64b33b44c66a432f27",
+      "placeholder_char_offset": 29978
+    },
+    {
+      "kind": "figure",
+      "item_id": "#/pictures/6",
+      "path": "figures/fig_007.png",
+      "caption": "Fig. 7. Results produced by (a) received signal with interference, (b) wavelet denoising, (c) ANC, (d) attention-based BiGRU, (d) complex-valued CNN and (f) RIMformer for one of the simulated chirps, which are presented in the time and STFT domains.",
+      "notes": "",
+      "locations": [
+        {
+          "page": 7,
+          "bbox": [
+            312.0066223144531,
+            61.130760192871094,
+            562.9030151367188,
+            531.9254649
+          ],
+          "panel_count": 6
+        }
+      ],
+      "review_required": true,
+      "sha256": "2548a925c2799b1ffba2b7d60eea6da7a7f96d619265e2f2d727c2828d783cf3",
+      "placeholder_char_offset": 31422
+    },
+    {
+      "kind": "figure",
+      "item_id": "#/pictures/7",
+      "path": "figures/fig_008.png",
+      "caption": "Fig. 8. Results produced by (a) signal with interference, (b) wavelet denoising, (c) ANC, (d) attention-based BiGRU, (d) complex-valued CNN, and (f) the proposed RIMformer on a set of 128 simulated chirps, presented as RD maps.",
+      "notes": "",
+      "locations": [
+        {
+          "page": 8,
+          "bbox": [
+            60.05961227416992,
+            61.10838317871094,
+            552.9837646484375,
+            335.6514649
+          ],
+          "panel_count": 6
+        }
+      ],
+      "review_required": true,
+      "sha256": "8bffe4b8ed9a64e672f8fb9bdeaebeaf13db1cf92c909f9a7d7c6594f6024c18",
+      "placeholder_char_offset": 32164
+    },
+    {
+      "kind": "figure",
+      "item_id": "#/pictures/8",
+      "path": "figures/fig_009.png",
+      "caption": "Fig. 9. The target SINRs of different methods, including wavelet denoising, ANC, attention-based BiGRU, complex-valued CNN, the proposed RIM-former and the base signal without interference. Each point represents the target SINR of the interference mitigation result produced for one set of test data.",
+      "notes": "",
+      "locations": [
+        {
+          "page": 8,
+          "bbox": [
+            55.86000061035156,
+            372.64520263671875,
+            293.1312255859375,
+            590.1064649
+          ],
+          "panel_count": 1
+        }
+      ],
+      "review_required": true,
+      "sha256": "9efce045bff97c0769a828d62e5e5ca846f5dea7527362c0595a44f36830fd8a",
+      "placeholder_char_offset": 32446
+    },
+    {
+      "kind": "table",
+      "item_id": "#/tables/2",
+      "path": "tables/table_003.txt",
+      "caption": "TABLE III COMPARISON AMONG THE RESULTS PRODUCED BY DIFFERENT METHODS",
+      "rows": 6,
+      "columns": 4,
+      "notes": "",
+      "native_baseline_rows_restored": 0,
+      "locations": [
+        {
+          "page": 8,
+          "bbox": [
+            311.232177734375,
+            411.4313049316406,
+            563.4974365234375,
+            492.2399597167969
+          ]
+        }
+      ],
+      "review_required": true,
+      "sha256": "55387495c1c786ba79e595ca5daae803d00085bdeed96834765b4604e8f9736f",
+      "placeholder_char_offset": 33728
+    },
+    {
+      "kind": "figure",
+      "item_id": "#/pictures/9",
+      "path": "figures/fig_010.png",
+      "caption": "Fig. 10. CFAR detection results and spectrograms of the outputs obtained from (a) wavelet denoising, (b) ANC, (c) attention-based BiGRU, (d) complex-valued CNN, and (e) RIMformer on measured data.",
+      "notes": "",
+      "locations": [
+        {
+          "page": 9,
+          "bbox": [
+            53.58067321777344,
+            63.03399658203125,
+            561.6849975585938,
+            298.1264649
+          ],
+          "panel_count": 5
+        }
+      ],
+      "review_required": true,
+      "sha256": "f3478f34bb1278b09c24e9b74c82b960c2764671ecdd06f9f50712a010ae2d65",
+      "placeholder_char_offset": 34674
+    },
+    {
+      "kind": "figure",
+      "item_id": "#/pictures/10",
+      "path": "figures/fig_011.png",
+      "caption": "Fig. 11. Scenario of the measured experiment. The radar marked with a yellow circle in the bottom-right corner is the victim, while those marked with red circles are the interference sources.",
+      "notes": "",
+      "locations": [
+        {
+          "page": 9,
+          "bbox": [
+            75.42870330810547,
+            334.117431640625,
+            272.8529357910156,
+            491.1184649
+          ],
+          "panel_count": 1
+        }
+      ],
+      "review_required": true,
+      "sha256": "2080b7f552a251300d458b109f5470ca75f960b4bd5584ff0f6e7aa85f88786c",
+      "placeholder_char_offset": 34920
+    },
+    {
+      "kind": "table",
+      "item_id": "#/tables/3",
+      "path": "tables/table_004.txt",
+      "caption": "TABLE IV PARAMETERS OF THE RADARS",
+      "rows": 6,
+      "columns": 4,
+      "notes": "",
+      "native_baseline_rows_restored": 0,
+      "locations": [
+        {
+          "page": 9,
+          "bbox": [
+            311.4526672363281,
+            374.236572265625,
+            568.924072265625,
+            448.76068115234375
+          ]
+        }
+      ],
+      "review_required": true,
+      "sha256": "e003e76aad9cd2973a8c5e4c76a6e41b551539dc3876ac63b193153cee9b43fa",
+      "placeholder_char_offset": 36217
+    }
+  ]
+}

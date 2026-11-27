@@ -1,0 +1,112 @@
+{
+  "status": "success",
+  "output": "/kaggle/working/doc/raw_v3/medical_compression",
+  "stage": "/kaggle/working/doc/raw_v3/.medical_compression.v3-partial",
+  "fingerprint": {
+    "source_pdf_sha256": "bd7617701ad8a87e7cfd4286f4924a351b007b652404c6eef5bbaf887badcaee",
+    "source_pdf_name": "medical_compression.pdf",
+    "script_sha256": "0a8227de91d19827941d62c78f9a3c7c3ea77f4c0c27c7ff3cff2b8be0aae1dc",
+    "packages": {
+      "docling": "2.154.0",
+      "docling-slim": "2.154.0",
+      "docling-core": "2.108.0",
+      "docling-ibm-models": "4.0.5",
+      "docling-parse": "7.28.0",
+      "torch": "2.11.0+cu130",
+      "torchvision": "0.26.0+cu130",
+      "transformers": "5.20.2",
+      "PyMuPDF": "2.2",
+      "pylatexenc": "2.11",
+      "onnxruntime": "1.32.0",
+      "rapidocr": "3.10.0",
+      "psutil": "5.9.5"
+    },
+    "device": "cuda",
+    "threads": 4,
+    "processing": {
+      "ocr": "off",
+      "document_type": "paper",
+      "chunk": "auto",
+      "chunk_pages": null
+    }
+  },
+  "plan": [
+    [
+      1,
+      7
+    ]
+  ],
+  "plan_metadata": {
+    "requested": "auto",
+    "page_cap": null,
+    "estimated_full_working_bytes": 126338757,
+    "heuristic_budget_bytes": 1610612736,
+    "available_ram_bytes": 23808430080,
+    "available_cuda_bytes_if_initialized": 7424770048,
+    "estimate_method": "page_pixels_at_scale_2_working_copies_plus_text_and_raster_density",
+    "reason": "within_estimated_budget"
+  },
+  "checkpoints": {
+    "pages_000001_000007": {
+      "start": 1,
+      "end": 7,
+      "ocr_enabled": false,
+      "ocr_reason": "manual_off",
+      "ocr_candidate_pages": [],
+      "bytes": 4776720,
+      "sha256": "9e2f51abdf2f4cbe9ce8c59bba1f7145dee764239d7767b95e7f7a9fd43ed14a",
+      "timings": {
+        "runtime_import_seconds": 1.597999994373822e-05,
+        "model_initialization_seconds": 0.0,
+        "converter_reused": true,
+        "conversion_seconds": 1.9953801860001477,
+        "checkpoint_export_seconds": 0.04783018900002389
+      }
+    }
+  },
+  "retries": [],
+  "artifacts": {
+    "citation_removal_log.json": {
+      "bytes": 25808,
+      "sha256": "8f8876c4754ecc9728ae9cf05d3376309569c7438bfe0cbf5669a1fd353443af"
+    },
+    "figures/fig_001.png": {
+      "bytes": 70848,
+      "sha256": "a14cb934256925aa23c08957cb89058fb778d84e9be1fce9dbfba9e04d2cdd15"
+    },
+    "figures/fig_002.png": {
+      "bytes": 597535,
+      "sha256": "bb1e98ab091dc13cd50ac2fc763bd361465a84143146cbbf48b69ab7a3827fae"
+    },
+    "figures/fig_003.png": {
+      "bytes": 98667,
+      "sha256": "9b0e2262716c84b9d2ffeaa5a5ce2e9e7b9956b81653b98de8c80e37be3d8ca3"
+    },
+    "figures/fig_004.png": {
+      "bytes": 68704,
+      "sha256": "9c0dac46c5aa3bd13fbc83047cd4f9686690c43c5617d4906bca214090c48942"
+    },
+    "figures/fig_005.png": {
+      "bytes": 133866,
+      "sha256": "efe66547f08b002a7ba7ea37f46f9c9d45c7975bf1962d273d45f820a480253a"
+    },
+    "intermediate.md": {
+      "bytes": 20715,
+      "sha256": "a518faeadafbfaff8ff8420a2238f0cf7784f09f000750ddde4f41ec731672a1"
+    },
+    "manifest.json": {
+      "bytes": 9042,
+      "sha256": "402868fdd0ca259582cc95f6db3851be102aca84d79a721478427d779ac91c47"
+    },
+    "parsed_document.json": {
+      "bytes": 4776720,
+      "sha256": "9e2f51abdf2f4cbe9ce8c59bba1f7145dee764239d7767b95e7f7a9fd43ed14a"
+    },
+    "quality_report.json": {
+      "bytes": 5428,
+      "sha256": "cf35ee925602c5f4a5335f2769cb07096a2f16c6ac969cbc13db0558894aa9f5"
+    }
+  },
+  "pdf_pages": 7,
+  "quality_status": "review_required"
+}

@@ -1,0 +1,132 @@
+{
+  "status": "success",
+  "output": "/kaggle/working/doc/raw_v3/single_column",
+  "stage": "/kaggle/working/doc/raw_v3/.single_column.v3-partial",
+  "fingerprint": {
+    "source_pdf_sha256": "af190516bd07cb2de55e75b6ba3c2ea33f9b5372044b2a10252901651eb7ce7f",
+    "source_pdf_name": "single_column.pdf",
+    "script_sha256": "0a8227de91d19827941d62c78f9a3c7c3ea77f4c0c27c7ff3cff2b8be0aae1dc",
+    "packages": {
+      "docling": "2.154.0",
+      "docling-slim": "2.154.0",
+      "docling-core": "2.108.0",
+      "docling-ibm-models": "4.0.5",
+      "docling-parse": "7.28.0",
+      "torch": "2.11.0+cu130",
+      "torchvision": "0.26.0+cu130",
+      "transformers": "5.20.2",
+      "PyMuPDF": "2.2",
+      "pylatexenc": "2.11",
+      "onnxruntime": "1.32.0",
+      "rapidocr": "3.10.0",
+      "psutil": "5.9.5"
+    },
+    "device": "cuda",
+    "threads": 4,
+    "processing": {
+      "ocr": "off",
+      "document_type": "paper",
+      "chunk": "auto",
+      "chunk_pages": null
+    }
+  },
+  "plan": [
+    [
+      1,
+      29
+    ]
+  ],
+  "plan_metadata": {
+    "requested": "auto",
+    "page_cap": null,
+    "estimated_full_working_bytes": 512190464,
+    "heuristic_budget_bytes": 1610612736,
+    "available_ram_bytes": 23468580864,
+    "available_cuda_bytes_if_initialized": 7422672896,
+    "estimate_method": "page_pixels_at_scale_2_working_copies_plus_text_and_raster_density",
+    "reason": "within_estimated_budget"
+  },
+  "checkpoints": {
+    "pages_000001_000029": {
+      "start": 1,
+      "end": 29,
+      "ocr_enabled": false,
+      "ocr_reason": "manual_off",
+      "ocr_candidate_pages": [],
+      "bytes": 16077342,
+      "sha256": "07d1f0c12210c69cb9a6b86c64a080e0e8cc157d2d52ce0205f44c0e2a926009",
+      "timings": {
+        "runtime_import_seconds": 2.0102000007682364e-05,
+        "model_initialization_seconds": 0.0,
+        "converter_reused": true,
+        "conversion_seconds": 217.4381609139998,
+        "checkpoint_export_seconds": 0.20952485300017543
+      }
+    }
+  },
+  "retries": [],
+  "artifacts": {
+    "citation_removal_log.json": {
+      "bytes": 32309,
+      "sha256": "617bbfac1c15e5c3ab9afdd335ba5f46242989033cfafbdb358bc4310a05027b"
+    },
+    "figures/fig_001.png": {
+      "bytes": 40370,
+      "sha256": "1ee664f4666a67ade2e4f7e1a7e256bf2d5b758e04ad657aaf4992b0530f81e7"
+    },
+    "figures/fig_002.png": {
+      "bytes": 80538,
+      "sha256": "fb6174e2f28be276de4a6b64f5a86dc87969d538de770716abecdc00c5c4d144"
+    },
+    "figures/fig_003.png": {
+      "bytes": 58868,
+      "sha256": "efabda50bdf763b020da89be1ff604773d6abe6fe58981ee43947cbb2305e0f7"
+    },
+    "figures/fig_004.png": {
+      "bytes": 66732,
+      "sha256": "c0bc9dc890c7e0b1d59c0341a5b677d5bd30fde18c5462be5ec0ae10c2e7f4c8"
+    },
+    "figures/fig_005.png": {
+      "bytes": 79101,
+      "sha256": "9ba3a560ac18ac8e5ada7c80092dc4b03f93fdcd59f1015488ceb200d0073a29"
+    },
+    "figures/fig_006.png": {
+      "bytes": 85886,
+      "sha256": "cc5e8981337c5d0f2bf54c0afc56e136b4351bf46ac29b84177d3caeec8977b0"
+    },
+    "figures/fig_007.png": {
+      "bytes": 50084,
+      "sha256": "20f6f0498183970da50dac83394ea997742a504de2b283a25633f69b10272508"
+    },
+    "figures/fig_008.png": {
+      "bytes": 105595,
+      "sha256": "42b5cc6185f42b27bd51366985b130917749ee2e36df604af080559da0ccfc90"
+    },
+    "intermediate.md": {
+      "bytes": 110477,
+      "sha256": "bfb0cede2be4985065726f00e267cb4a0ac68d8e748b8ef0d4903d7a47dc0142"
+    },
+    "manifest.json": {
+      "bytes": 138982,
+      "sha256": "d30ede9e689f5f865d88395e417b49db6587305adbeea99a2ff11bf434a64596"
+    },
+    "parsed_document.json": {
+      "bytes": 16077342,
+      "sha256": "07d1f0c12210c69cb9a6b86c64a080e0e8cc157d2d52ce0205f44c0e2a926009"
+    },
+    "quality_report.json": {
+      "bytes": 28245,
+      "sha256": "c667adf58bb08977424715661d7867fb3a849ebbcdf5290a4e4850b46d455793"
+    },
+    "tables/table_001.txt": {
+      "bytes": 1081,
+      "sha256": "eda1e70932756ac17b4c9fd23ccee07f2a4c1d56e5cfa290fb748b6f330e4f50"
+    },
+    "tables/table_002.txt": {
+      "bytes": 528,
+      "sha256": "bd91490395ef511cb9343a4235bc0a03608f9fb49a07507d1275e75397a03978"
+    }
+  },
+  "pdf_pages": 29,
+  "quality_status": "review_required"
+}

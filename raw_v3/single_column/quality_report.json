@@ -1,0 +1,1038 @@
+{
+  "status": "review_required",
+  "execution_checks_passed": true,
+  "scientific_accuracy_verified": false,
+  "statistics": {
+    "inline_math_replacements": 1215,
+    "text_blocks": 516,
+    "technical_or_unclassified_footnotes_preserved": 4,
+    "formula_glyph_corrections": 34,
+    "display_equations": 109,
+    "formulas_without_native_reconciliation": 15,
+    "formulas_with_low_native_glyph_agreement": 18,
+    "tables": 2,
+    "figures": 8,
+    "continuation_blocks_joined": 16,
+    "confirmed_bibliography_heading": 1,
+    "bibliography_entry": 31,
+    "prose_blocks_without_native_reconstruction": 1,
+    "numeric_citation_groups_removed": 0,
+    "numeric_bracket_groups_retained": 41
+  },
+  "errors": [],
+  "warnings": [
+    {
+      "item_id": "#/texts/41",
+      "reason": "low_native_formula_glyph_agreement"
+    },
+    {
+      "item_id": "#/texts/46",
+      "reason": "low_native_formula_glyph_agreement"
+    },
+    {
+      "item_id": "#/texts/54",
+      "reason": "low_native_formula_glyph_agreement"
+    },
+    {
+      "item_id": "#/texts/60",
+      "reason": "low_native_formula_glyph_agreement"
+    },
+    {
+      "item_id": "#/texts/66",
+      "reason": "low_native_formula_glyph_agreement"
+    },
+    {
+      "item_id": "#/texts/68",
+      "reason": "low_native_formula_glyph_agreement"
+    },
+    {
+      "item_id": "#/texts/77",
+      "reason": "low_native_formula_glyph_agreement"
+    },
+    {
+      "item_id": "#/texts/92",
+      "reason": "low_native_formula_glyph_agreement"
+    },
+    {
+      "item_id": "#/texts/95",
+      "reason": "low_native_formula_glyph_agreement"
+    },
+    {
+      "item_id": "#/texts/186",
+      "reason": "low_native_formula_glyph_agreement"
+    },
+    {
+      "item_id": "#/texts/198",
+      "reason": "low_native_formula_glyph_agreement"
+    },
+    {
+      "item_id": "#/texts/220",
+      "reason": "low_native_formula_glyph_agreement"
+    },
+    {
+      "item_id": "#/texts/517",
+      "reason": "low_native_formula_glyph_agreement"
+    },
+    {
+      "item_id": "#/texts/519",
+      "reason": "low_native_formula_glyph_agreement"
+    },
+    {
+      "item_id": "#/texts/566",
+      "reason": "low_native_formula_glyph_agreement"
+    },
+    {
+      "item_id": "#/texts/586",
+      "reason": "low_native_formula_glyph_agreement"
+    },
+    {
+      "item_id": "#/texts/617",
+      "reason": "low_native_formula_glyph_agreement"
+    },
+    {
+      "item_id": "#/texts/621",
+      "reason": "low_native_formula_glyph_agreement"
+    }
+  ],
+  "review_reasons": [
+    "page_integrity_signals",
+    "section_or_reading_order_signals",
+    "verify_math_and_assets_against_pdf"
+  ],
+  "manual_review_required": true,
+  "document_profile": {
+    "requested": "paper",
+    "applied": "paper",
+    "reason": "manual_override"
+  },
+  "pages_total": 29,
+  "pages_processed": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29
+  ],
+  "pages_skipped": [],
+  "pages_failed": [],
+  "pages": [
+    {
+      "page": 1,
+      "width": 612.0,
+      "height": 792.0,
+      "rotation": 0,
+      "native_text_chars": 3849,
+      "damaged_chars": 0,
+      "image_coverage": 0.0,
+      "body_chars": 3848,
+      "text_blocks": 11,
+      "classification": "native_text",
+      "native_reliable": true,
+      "ocr_candidate": false,
+      "structured_semantic_chars": 4728,
+      "structured_asset_items": 0,
+      "flags": []
+    },
+    {
+      "page": 2,
+      "width": 612.0,
+      "height": 792.0,
+      "rotation": 0,
+      "native_text_chars": 3958,
+      "damaged_chars": 0,
+      "image_coverage": 0.0,
+      "body_chars": 3932,
+      "text_blocks": 18,
+      "classification": "native_text",
+      "native_reliable": true,
+      "ocr_candidate": false,
+      "structured_semantic_chars": 6655,
+      "structured_asset_items": 2,
+      "flags": []
+    },
+    {
+      "page": 3,
+      "width": 612.0,
+      "height": 792.0,
+      "rotation": 0,
+      "native_text_chars": 3503,
+      "damaged_chars": 4,
+      "image_coverage": 0.0,
+      "body_chars": 3428,
+      "text_blocks": 22,
+      "classification": "native_text",
+      "native_reliable": true,
+      "ocr_candidate": false,
+      "structured_semantic_chars": 4714,
+      "structured_asset_items": 3,
+      "flags": [
+        "suspect_native_glyphs"
+      ]
+    },
+    {
+      "page": 4,
+      "width": 612.0,
+      "height": 792.0,
+      "rotation": 0,
+      "native_text_chars": 2262,
+      "damaged_chars": 0,
+      "image_coverage": 0.0,
+      "body_chars": 2182,
+      "text_blocks": 46,
+      "classification": "native_text",
+      "native_reliable": true,
+      "ocr_candidate": false,
+      "structured_semantic_chars": 3351,
+      "structured_asset_items": 7,
+      "flags": []
+    },
+    {
+      "page": 5,
+      "width": 612.0,
+      "height": 792.0,
+      "rotation": 0,
+      "native_text_chars": 2608,
+      "damaged_chars": 14,
+      "image_coverage": 0.0,
+      "body_chars": 2540,
+      "text_blocks": 52,
+      "classification": "native_text",
+      "native_reliable": true,
+      "ocr_candidate": false,
+      "structured_semantic_chars": 3779,
+      "structured_asset_items": 6,
+      "flags": [
+        "suspect_native_glyphs"
+      ]
+    },
+    {
+      "page": 6,
+      "width": 612.0,
+      "height": 792.0,
+      "rotation": 0,
+      "native_text_chars": 3255,
+      "damaged_chars": 8,
+      "image_coverage": 0.0,
+      "body_chars": 3056,
+      "text_blocks": 57,
+      "classification": "native_text",
+      "native_reliable": true,
+      "ocr_candidate": false,
+      "structured_semantic_chars": 5737,
+      "structured_asset_items": 6,
+      "flags": [
+        "suspect_native_glyphs"
+      ]
+    },
+    {
+      "page": 7,
+      "width": 612.0,
+      "height": 792.0,
+      "rotation": 0,
+      "native_text_chars": 2294,
+      "damaged_chars": 2,
+      "image_coverage": 0.0,
+      "body_chars": 2255,
+      "text_blocks": 38,
+      "classification": "native_text",
+      "native_reliable": true,
+      "ocr_candidate": false,
+      "structured_semantic_chars": 3441,
+      "structured_asset_items": 4,
+      "flags": [
+        "suspect_native_glyphs"
+      ]
+    },
+    {
+      "page": 8,
+      "width": 612.0,
+      "height": 792.0,
+      "rotation": 0,
+      "native_text_chars": 2912,
+      "damaged_chars": 6,
+      "image_coverage": 0.0,
+      "body_chars": 2886,
+      "text_blocks": 43,
+      "classification": "native_text",
+      "native_reliable": true,
+      "ocr_candidate": false,
+      "structured_semantic_chars": 4405,
+      "structured_asset_items": 6,
+      "flags": [
+        "suspect_native_glyphs"
+      ]
+    },
+    {
+      "page": 9,
+      "width": 612.0,
+      "height": 792.0,
+      "rotation": 0,
+      "native_text_chars": 3138,
+      "damaged_chars": 10,
+      "image_coverage": 0.0,
+      "body_chars": 3099,
+      "text_blocks": 37,
+      "classification": "native_text",
+      "native_reliable": true,
+      "ocr_candidate": false,
+      "structured_semantic_chars": 5266,
+      "structured_asset_items": 3,
+      "flags": [
+        "suspect_native_glyphs"
+      ]
+    },
+    {
+      "page": 10,
+      "width": 612.0,
+      "height": 792.0,
+      "rotation": 0,
+      "native_text_chars": 2606,
+      "damaged_chars": 4,
+      "image_coverage": 0.0,
+      "body_chars": 2579,
+      "text_blocks": 53,
+      "classification": "native_text",
+      "native_reliable": true,
+      "ocr_candidate": false,
+      "structured_semantic_chars": 4436,
+      "structured_asset_items": 6,
+      "flags": [
+        "suspect_native_glyphs"
+      ]
+    },
+    {
+      "page": 11,
+      "width": 612.0,
+      "height": 792.0,
+      "rotation": 0,
+      "native_text_chars": 2934,
+      "damaged_chars": 4,
+      "image_coverage": 0.0,
+      "body_chars": 2882,
+      "text_blocks": 43,
+      "classification": "native_text",
+      "native_reliable": true,
+      "ocr_candidate": false,
+      "structured_semantic_chars": 4195,
+      "structured_asset_items": 5,
+      "flags": [
+        "suspect_native_glyphs"
+      ]
+    },
+    {
+      "page": 12,
+      "width": 612.0,
+      "height": 792.0,
+      "rotation": 0,
+      "native_text_chars": 2912,
+      "damaged_chars": 6,
+      "image_coverage": 0.0,
+      "body_chars": 2834,
+      "text_blocks": 48,
+      "classification": "native_text",
+      "native_reliable": true,
+      "ocr_candidate": false,
+      "structured_semantic_chars": 4403,
+      "structured_asset_items": 6,
+      "flags": [
+        "suspect_native_glyphs"
+      ]
+    },
+    {
+      "page": 13,
+      "width": 612.0,
+      "height": 792.0,
+      "rotation": 0,
+      "native_text_chars": 3201,
+      "damaged_chars": 10,
+      "image_coverage": 0.0,
+      "body_chars": 2928,
+      "text_blocks": 50,
+      "classification": "native_text",
+      "native_reliable": true,
+      "ocr_candidate": false,
+      "structured_semantic_chars": 4493,
+      "structured_asset_items": 4,
+      "flags": [
+        "suspect_native_glyphs"
+      ]
+    },
+    {
+      "page": 14,
+      "width": 612.0,
+      "height": 792.0,
+      "rotation": 0,
+      "native_text_chars": 2594,
+      "damaged_chars": 0,
+      "image_coverage": 0.0,
+      "body_chars": 2486,
+      "text_blocks": 35,
+      "classification": "native_text",
+      "native_reliable": true,
+      "ocr_candidate": false,
+      "structured_semantic_chars": 3091,
+      "structured_asset_items": 1,
+      "flags": []
+    },
+    {
+      "page": 15,
+      "width": 612.0,
+      "height": 792.0,
+      "rotation": 0,
+      "native_text_chars": 1742,
+      "damaged_chars": 0,
+      "image_coverage": 0.0,
+      "body_chars": 1540,
+      "text_blocks": 41,
+      "classification": "native_text",
+      "native_reliable": true,
+      "ocr_candidate": false,
+      "structured_semantic_chars": 1994,
+      "structured_asset_items": 2,
+      "flags": []
+    },
+    {
+      "page": 16,
+      "width": 612.0,
+      "height": 792.0,
+      "rotation": 0,
+      "native_text_chars": 2967,
+      "damaged_chars": 0,
+      "image_coverage": 0.0,
+      "body_chars": 2940,
+      "text_blocks": 36,
+      "classification": "native_text",
+      "native_reliable": true,
+      "ocr_candidate": false,
+      "structured_semantic_chars": 3786,
+      "structured_asset_items": 1,
+      "flags": []
+    },
+    {
+      "page": 17,
+      "width": 612.0,
+      "height": 792.0,
+      "rotation": 0,
+      "native_text_chars": 3025,
+      "damaged_chars": 0,
+      "image_coverage": 0.0,
+      "body_chars": 2932,
+      "text_blocks": 33,
+      "classification": "native_text",
+      "native_reliable": true,
+      "ocr_candidate": false,
+      "structured_semantic_chars": 3887,
+      "structured_asset_items": 1,
+      "flags": []
+    },
+    {
+      "page": 18,
+      "width": 612.0,
+      "height": 792.0,
+      "rotation": 0,
+      "native_text_chars": 4478,
+      "damaged_chars": 0,
+      "image_coverage": 0.0,
+      "body_chars": 4382,
+      "text_blocks": 25,
+      "classification": "native_text",
+      "native_reliable": true,
+      "ocr_candidate": false,
+      "structured_semantic_chars": 5167,
+      "structured_asset_items": 0,
+      "flags": []
+    },
+    {
+      "page": 19,
+      "width": 612.0,
+      "height": 792.0,
+      "rotation": 0,
+      "native_text_chars": 1158,
+      "damaged_chars": 0,
+      "image_coverage": 0.0,
+      "body_chars": 1010,
+      "text_blocks": 7,
+      "classification": "native_text",
+      "native_reliable": true,
+      "ocr_candidate": false,
+      "structured_semantic_chars": 1294,
+      "structured_asset_items": 0,
+      "flags": []
+    },
+    {
+      "page": 20,
+      "width": 612.0,
+      "height": 792.0,
+      "rotation": 0,
+      "native_text_chars": 2261,
+      "damaged_chars": 12,
+      "image_coverage": 0.0,
+      "body_chars": 2187,
+      "text_blocks": 69,
+      "classification": "native_text",
+      "native_reliable": true,
+      "ocr_candidate": false,
+      "structured_semantic_chars": 4222,
+      "structured_asset_items": 9,
+      "flags": [
+        "suspect_native_glyphs"
+      ]
+    },
+    {
+      "page": 21,
+      "width": 612.0,
+      "height": 792.0,
+      "rotation": 0,
+      "native_text_chars": 2452,
+      "damaged_chars": 18,
+      "image_coverage": 0.0,
+      "body_chars": 2368,
+      "text_blocks": 85,
+      "classification": "native_text",
+      "native_reliable": true,
+      "ocr_candidate": false,
+      "structured_semantic_chars": 4390,
+      "structured_asset_items": 7,
+      "flags": [
+        "suspect_native_glyphs"
+      ]
+    },
+    {
+      "page": 22,
+      "width": 612.0,
+      "height": 792.0,
+      "rotation": 0,
+      "native_text_chars": 2275,
+      "damaged_chars": 10,
+      "image_coverage": 0.0,
+      "body_chars": 2077,
+      "text_blocks": 52,
+      "classification": "native_text",
+      "native_reliable": true,
+      "ocr_candidate": false,
+      "structured_semantic_chars": 3942,
+      "structured_asset_items": 8,
+      "flags": [
+        "suspect_native_glyphs"
+      ]
+    },
+    {
+      "page": 23,
+      "width": 612.0,
+      "height": 792.0,
+      "rotation": 0,
+      "native_text_chars": 2782,
+      "damaged_chars": 2,
+      "image_coverage": 0.0,
+      "body_chars": 2631,
+      "text_blocks": 65,
+      "classification": "native_text",
+      "native_reliable": true,
+      "ocr_candidate": false,
+      "structured_semantic_chars": 4543,
+      "structured_asset_items": 6,
+      "flags": [
+        "suspect_native_glyphs"
+      ]
+    },
+    {
+      "page": 24,
+      "width": 612.0,
+      "height": 792.0,
+      "rotation": 0,
+      "native_text_chars": 2637,
+      "damaged_chars": 16,
+      "image_coverage": 0.0,
+      "body_chars": 2610,
+      "text_blocks": 63,
+      "classification": "native_text",
+      "native_reliable": true,
+      "ocr_candidate": false,
+      "structured_semantic_chars": 4226,
+      "structured_asset_items": 7,
+      "flags": [
+        "suspect_native_glyphs"
+      ]
+    },
+    {
+      "page": 25,
+      "width": 612.0,
+      "height": 792.0,
+      "rotation": 0,
+      "native_text_chars": 2723,
+      "damaged_chars": 8,
+      "image_coverage": 0.0,
+      "body_chars": 2659,
+      "text_blocks": 63,
+      "classification": "native_text",
+      "native_reliable": true,
+      "ocr_candidate": false,
+      "structured_semantic_chars": 4399,
+      "structured_asset_items": 6,
+      "flags": [
+        "suspect_native_glyphs"
+      ]
+    },
+    {
+      "page": 26,
+      "width": 612.0,
+      "height": 792.0,
+      "rotation": 0,
+      "native_text_chars": 2481,
+      "damaged_chars": 14,
+      "image_coverage": 0.0,
+      "body_chars": 2454,
+      "text_blocks": 69,
+      "classification": "native_text",
+      "native_reliable": true,
+      "ocr_candidate": false,
+      "structured_semantic_chars": 4151,
+      "structured_asset_items": 8,
+      "flags": [
+        "suspect_native_glyphs"
+      ]
+    },
+    {
+      "page": 27,
+      "width": 612.0,
+      "height": 792.0,
+      "rotation": 0,
+      "native_text_chars": 397,
+      "damaged_chars": 2,
+      "image_coverage": 0.0,
+      "body_chars": 336,
+      "text_blocks": 17,
+      "classification": "native_text",
+      "native_reliable": true,
+      "ocr_candidate": false,
+      "structured_semantic_chars": 579,
+      "structured_asset_items": 1,
+      "flags": [
+        "suspect_native_glyphs"
+      ]
+    },
+    {
+      "page": 28,
+      "width": 612.0,
+      "height": 792.0,
+      "rotation": 0,
+      "native_text_chars": 1753,
+      "damaged_chars": 6,
+      "image_coverage": 0.0,
+      "body_chars": 1695,
+      "text_blocks": 35,
+      "classification": "native_text",
+      "native_reliable": true,
+      "ocr_candidate": false,
+      "structured_semantic_chars": 2347,
+      "structured_asset_items": 2,
+      "flags": [
+        "suspect_native_glyphs"
+      ]
+    },
+    {
+      "page": 29,
+      "width": 612.0,
+      "height": 792.0,
+      "rotation": 0,
+      "native_text_chars": 1085,
+      "damaged_chars": 0,
+      "image_coverage": 0.0,
+      "body_chars": 1045,
+      "text_blocks": 37,
+      "classification": "native_text",
+      "native_reliable": true,
+      "ocr_candidate": false,
+      "structured_semantic_chars": 1158,
+      "structured_asset_items": 2,
+      "flags": []
+    }
+  ],
+  "ocr_mode": "off",
+  "ocr_enabled": false,
+  "ocr_regions_observable": false,
+  "section_removals": [
+    {
+      "item_id": "#/texts/457",
+      "page": 18,
+      "reason": "confirmed_bibliography_heading",
+      "text_preview": "References"
+    },
+    {
+      "item_id": "#/texts/458",
+      "page": 18,
+      "reason": "bibliography_entry",
+      "text_preview": "[1] K. Abraham, E. Gassiat and Z. Naulet. Fundamental limits for learning hidden Markov model parameters. IEEE Transactions on Information Theory, 69(3):1777-17"
+    },
+    {
+      "item_id": "#/texts/459",
+      "page": 18,
+      "reason": "bibliography_entry",
+      "text_preview": "[2] A. Ang and A. Timmermann. Regime changes and financial markets. Annual Review of Financial Economics, 4:313-337, 2012."
+    },
+    {
+      "item_id": "#/texts/460",
+      "page": 18,
+      "reason": "bibliography_entry",
+      "text_preview": "[3] S. Asmussen. Applied Probability and Queues. 2nd edition, Springer, 2003."
+    },
+    {
+      "item_id": "#/texts/461",
+      "page": 18,
+      "reason": "bibliography_entry",
+      "text_preview": "[4] K. Azuma. Weighted sums of certain dependent random variables. Tˆ ohoku Mathematical Journal, 19(3):357-367, 1967."
+    },
+    {
+      "item_id": "#/texts/462",
+      "page": 18,
+      "reason": "bibliography_entry",
+      "text_preview": "[5] M. Basseville and I. V. Nikiforov. Detection of Abrupt Changes: Theory and Application. Prentice Hall, 1993."
+    },
+    {
+      "item_id": "#/texts/463",
+      "page": 18,
+      "reason": "bibliography_entry",
+      "text_preview": "[6] T. Boot and A. Pick. Optimal forecasts from Markov switching models. Journal of Business & Economic Statistics, 36(4):628-642, 2018."
+    },
+    {
+      "item_id": "#/texts/464",
+      "page": 18,
+      "reason": "bibliography_entry",
+      "text_preview": "[7] O. Capp´e, E. Moulines and T. Ryd´en. Inference in Hidden Markov Models. Springer, 2005."
+    },
+    {
+      "item_id": "#/texts/465",
+      "page": 18,
+      "reason": "bibliography_entry",
+      "text_preview": "[8] P. Chigansky. On filtering of Markov chains in strong noise. IEEE Transactions on Information Theory, 52(9):4267-4272, 2006."
+    },
+    {
+      "item_id": "#/texts/466",
+      "page": 18,
+      "reason": "bibliography_entry",
+      "text_preview": "[9] S. P. M. Choi, D.-Y. Yeung and N. L. Zhang. An environment model for nonstationary reinforcement learning. In Advances in Neural Information Processing Syst"
+    },
+    {
+      "item_id": "#/texts/467",
+      "page": 18,
+      "reason": "bibliography_entry",
+      "text_preview": "[10] M. Dai, Q. Zhang and Q. J. Zhu. Trend following trading under a regime switching model. SIAM Journal on Financial Mathematics, 1(1):780-810, 2010."
+    },
+    {
+      "item_id": "#/texts/468",
+      "page": 18,
+      "reason": "bibliography_entry",
+      "text_preview": "[11] A. Dembo and O. Zeitouni. Large Deviations Techniques and Applications. 2nd edition, Springer, 1998."
+    },
+    {
+      "item_id": "#/texts/469",
+      "page": 18,
+      "reason": "bibliography_entry",
+      "text_preview": "[12] B. Eichinger and C. Kirch. A MOSUM procedure for the estimation of multiple random change points. Bernoulli, 24(1):526-564, 2018."
+    },
+    {
+      "item_id": "#/texts/470",
+      "page": 18,
+      "reason": "bibliography_entry",
+      "text_preview": "[13] P. Gajane, R. Ortner and P. Auer. A sliding-window algorithm for Markov decision processes with arbitrarily changing rewards and transitions. arXiv:1805.10"
+    },
+    {
+      "item_id": "#/texts/471",
+      "page": 18,
+      "reason": "bibliography_entry",
+      "text_preview": "[14] A. Garivier and E. Moulines. On upper-confidence bound policies for switching bandit problems. In Algorithmic Learning Theory, Lecture Notes in Computer Sc"
+    },
+    {
+      "item_id": "#/texts/472",
+      "page": 18,
+      "reason": "bibliography_entry",
+      "text_preview": "[15] E. Gassiat, I. Kaddouri and Z. Naulet. Clustering risk in nonparametric hidden Markov and i.i.d. models. The Annals of Statistics, 53(6):2409-2429, 2025. d"
+    },
+    {
+      "item_id": "#/texts/473",
+      "page": 18,
+      "reason": "bibliography_entry",
+      "text_preview": "[16] J. D. Hamilton. A new approach to the economic analysis of nonstationary time series and the business cycle. Econometrica, 57(2):357-384, 1989."
+    },
+    {
+      "item_id": "#/texts/474",
+      "page": 18,
+      "reason": "bibliography_entry",
+      "text_preview": "[17] M. Khammassi, V. Bordignon, V. Matta and A. H. Sayed. Fundamental social learning scaling law for tracking hidden Markov models. In Proceedings of the IEEE"
+    },
+    {
+      "item_id": "#/texts/475",
+      "page": 18,
+      "reason": "bibliography_entry",
+      "text_preview": "[18] R. Khasminskii and O. Zeitouni. Asymptotic filtering for finite state Markov chains. Stochastic Processes and their Applications, 63(1):1-10, 1996."
+    },
+    {
+      "item_id": "#/texts/476",
+      "page": 18,
+      "reason": "bibliography_entry",
+      "text_preview": "[19] C. Kirch and P. Klein. Moving sum data segmentation for stochastic processes based on invariance. Statistica Sinica, 33(2):873-892, 2023."
+    },
+    {
+      "item_id": "#/texts/477",
+      "page": 18,
+      "reason": "bibliography_entry",
+      "text_preview": "[20] T. L. Lai. Control charts based on weighted sums. The Annals of Statistics, 2(1):134-147, 1974."
+    },
+    {
+      "item_id": "#/texts/478",
+      "page": 18,
+      "reason": "bibliography_entry",
+      "text_preview": "[21] R. Langrock, R. King, J. Matthiopoulos, L. Thomas, D. Fortin and J. M. Morales. Flexible and practical modeling of animal telemetry data: hidden Markov mod"
+    },
+    {
+      "item_id": "#/texts/479",
+      "page": 18,
+      "reason": "bibliography_entry",
+      "text_preview": "[22] A. Lunde and A. Timmermann. Duration dependence in stock prices: an analysis of bull and bear markets. Journal of Business & Economic Statistics, 22(3):253"
+    },
+    {
+      "item_id": "#/texts/480",
+      "page": 18,
+      "reason": "bibliography_entry",
+      "text_preview": "[23] A. Pambukyan and H. Nersisyan. Sliding-window detection of hidden regimes: code, version 1.0.0. Zenodo, 2026. doi:10.5281/zenodo.24532266."
+    },
+    {
+      "item_id": "#/texts/481",
+      "page": 18,
+      "reason": "bibliography_entry",
+      "text_preview": "[24] A. Pambukyan, A. K. J. Saudagar and S. Kumar. Ergodicity and regime recoverability in finite Markov-modulated random walks. Scientific Reports, 16:12376, 2"
+    },
+    {
+      "item_id": "#/texts/484",
+      "page": 19,
+      "reason": "bibliography_entry",
+      "text_preview": "[25] F. Persson, M. Lind´en, C. Unoson and J. Elf. Extracting intracellular diffusive states and transition rates from singlemolecule tracking data. Nature Meth"
+    },
+    {
+      "item_id": "#/texts/485",
+      "page": 19,
+      "reason": "bibliography_entry",
+      "text_preview": "[26] N. U. Prabhu and Y. Zhu. Markov-modulated queueing systems. Queueing Systems, 5:215-246, 1989."
+    },
+    {
+      "item_id": "#/texts/486",
+      "page": 19,
+      "reason": "bibliography_entry",
+      "text_preview": "[27] J. M. Schwier, R. R. Brooks and C. Griffin. Methods to window data to differentiate between Markov models. IEEE Transactions on Systems, Man, and Cyberneti"
+    },
+    {
+      "item_id": "#/texts/487",
+      "page": 19,
+      "reason": "bibliography_entry",
+      "text_preview": "[28] S. A. Sheikh and D. A. Bhat. Pockets of predictability: a stochastic crowding model and finite-sample regime detection for the endogenous decay of trading "
+    },
+    {
+      "item_id": "#/texts/488",
+      "page": 19,
+      "reason": "bibliography_entry",
+      "text_preview": "[29] L. Xie, G. V. Moustakides and Y. Xie. Window-limited CUSUM for sequential change detection. IEEE Transactions on Information Theory, 69(9):5990-6005, 2023."
+    },
+    {
+      "item_id": "#/texts/489",
+      "page": 19,
+      "reason": "bibliography_entry",
+      "text_preview": "[30] Y. Zhao, O. Eberhard, M. Khammassi, A. H. Sayed and M. Muehlebach. Why linear recurrent memory works in partially observable reinforcement learning. In Pro"
+    },
+    {
+      "item_id": "#/texts/490",
+      "page": 19,
+      "reason": "bibliography_entry",
+      "text_preview": "[31] X. Zhou, Y. Xiong, N. Chen and X. Gao. Regime switching bandits. In Advances in Neural Information Processing Systems 34, 2021."
+    }
+  ],
+  "bibliographies": [
+    {
+      "heading": "References",
+      "heading_id": "#/texts/457",
+      "page": 18,
+      "scope": "document",
+      "native_heading_match": true,
+      "structured_heading": true,
+      "entry_count": 31,
+      "numbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31
+      ],
+      "end_page": 19
+    }
+  ],
+  "section_warnings": [],
+  "appendices": [
+    {
+      "item_id": "#/texts/513",
+      "text": "Appendix A. Proofs",
+      "page": 20,
+      "depth": 1,
+      "scope": "#/texts/513",
+      "appendix": true
+    },
+    {
+      "item_id": "#/texts/658",
+      "text": "Appendix B. Additional Experiments",
+      "page": 28,
+      "depth": 1,
+      "scope": "#/texts/658",
+      "appendix": true
+    }
+  ],
+  "reading_order_warnings": [
+    {
+      "page": 7,
+      "previous": "#/texts/114",
+      "item": "#/texts/115"
+    },
+    {
+      "page": 7,
+      "previous": "#/texts/115",
+      "item": "#/texts/116"
+    },
+    {
+      "page": 7,
+      "previous": "#/texts/116",
+      "item": "#/texts/117"
+    },
+    {
+      "page": 14,
+      "previous": "#/texts/265",
+      "item": "#/texts/266"
+    },
+    {
+      "page": 14,
+      "previous": "#/texts/266",
+      "item": "#/texts/267"
+    },
+    {
+      "page": 15,
+      "previous": "#/texts/318",
+      "item": "#/texts/319"
+    },
+    {
+      "page": 15,
+      "previous": "#/texts/345",
+      "item": "#/texts/346"
+    },
+    {
+      "page": 15,
+      "previous": "#/texts/350",
+      "item": "#/texts/351"
+    },
+    {
+      "page": 16,
+      "previous": "#/texts/400",
+      "item": "#/texts/401"
+    },
+    {
+      "page": 16,
+      "previous": "#/texts/401",
+      "item": "#/texts/402"
+    },
+    {
+      "page": 17,
+      "previous": "#/texts/426",
+      "item": "#/texts/427"
+    }
+  ],
+  "asset_warnings": [
+    {
+      "item_id": "#/pictures/1",
+      "reason": "no_linked_caption"
+    },
+    {
+      "item_id": "#/texts/297",
+      "page": 14,
+      "reason": "unlinked_caption_preserved"
+    }
+  ],
+  "chunk": {
+    "requested": "auto",
+    "page_cap": null,
+    "estimated_full_working_bytes": 512190464,
+    "heuristic_budget_bytes": 1610612736,
+    "available_ram_bytes": 23468580864,
+    "available_cuda_bytes_if_initialized": 7422672896,
+    "estimate_method": "page_pixels_at_scale_2_working_copies_plus_text_and_raster_density",
+    "reason": "within_estimated_budget",
+    "reused_ranges": 0,
+    "ranges": [
+      {
+        "start": 1,
+        "end": 29,
+        "ocr_enabled": false,
+        "ocr_reason": "manual_off",
+        "ocr_candidate_pages": [],
+        "bytes": 16077342,
+        "sha256": "07d1f0c12210c69cb9a6b86c64a080e0e8cc157d2d52ce0205f44c0e2a926009",
+        "timings": {
+          "runtime_import_seconds": 2.0102000007682364e-05,
+          "model_initialization_seconds": 0.0,
+          "converter_reused": true,
+          "conversion_seconds": 217.4381609139998,
+          "checkpoint_export_seconds": 0.20952485300017543
+        },
+        "namespace": null
+      }
+    ],
+    "memory_retries": []
+  },
+  "chunk_boundary_warnings": [],
+  "html_used": false,
+  "gpt_api_used": false
+}

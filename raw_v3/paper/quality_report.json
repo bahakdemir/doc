@@ -1,0 +1,321 @@
+{
+  "status": "review_required",
+  "execution_checks_passed": true,
+  "scientific_accuracy_verified": false,
+  "statistics": {
+    "inline_math_replacements": 4,
+    "text_blocks": 71,
+    "headers_footers_or_page_numbers_removed": 5,
+    "figures": 3,
+    "formula_glyph_corrections": 0,
+    "display_equations": 1,
+    "continuation_blocks_joined": 3,
+    "tables": 5,
+    "confirmed_bibliography_heading": 1,
+    "bibliography_entry": 14,
+    "numeric_citation_groups_removed": 0,
+    "numeric_bracket_groups_retained": 16
+  },
+  "errors": [],
+  "warnings": [],
+  "review_reasons": [
+    "page_integrity_signals",
+    "verify_math_and_assets_against_pdf"
+  ],
+  "manual_review_required": true,
+  "document_profile": {
+    "requested": "paper",
+    "applied": "paper",
+    "reason": "manual_override"
+  },
+  "pages_total": 5,
+  "pages_processed": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "pages_skipped": [],
+  "pages_failed": [],
+  "pages": [
+    {
+      "page": 1,
+      "width": 595.219970703125,
+      "height": 842.0,
+      "rotation": 0,
+      "native_text_chars": 4508,
+      "damaged_chars": 0,
+      "image_coverage": 0.0,
+      "body_chars": 4421,
+      "text_blocks": 16,
+      "classification": "native_text",
+      "native_reliable": true,
+      "ocr_candidate": false,
+      "structured_semantic_chars": 5395,
+      "structured_asset_items": 0,
+      "flags": []
+    },
+    {
+      "page": 2,
+      "width": 595.219970703125,
+      "height": 842.0,
+      "rotation": 0,
+      "native_text_chars": 4209,
+      "damaged_chars": 1,
+      "image_coverage": 0.0,
+      "body_chars": 4158,
+      "text_blocks": 34,
+      "classification": "native_text",
+      "native_reliable": true,
+      "ocr_candidate": false,
+      "structured_semantic_chars": 5624,
+      "structured_asset_items": 2,
+      "flags": [
+        "suspect_native_glyphs"
+      ]
+    },
+    {
+      "page": 3,
+      "width": 595.219970703125,
+      "height": 842.0,
+      "rotation": 0,
+      "native_text_chars": 2032,
+      "damaged_chars": 0,
+      "image_coverage": 0.0469,
+      "body_chars": 1976,
+      "text_blocks": 26,
+      "classification": "native_text",
+      "native_reliable": true,
+      "ocr_candidate": false,
+      "structured_semantic_chars": 2463,
+      "structured_asset_items": 3,
+      "flags": []
+    },
+    {
+      "page": 4,
+      "width": 595.219970703125,
+      "height": 842.0,
+      "rotation": 0,
+      "native_text_chars": 2408,
+      "damaged_chars": 0,
+      "image_coverage": 0.0,
+      "body_chars": 2357,
+      "text_blocks": 14,
+      "classification": "native_text",
+      "native_reliable": true,
+      "ocr_candidate": false,
+      "structured_semantic_chars": 2689,
+      "structured_asset_items": 3,
+      "flags": []
+    },
+    {
+      "page": 5,
+      "width": 595.219970703125,
+      "height": 842.0,
+      "rotation": 0,
+      "native_text_chars": 3772,
+      "damaged_chars": 0,
+      "image_coverage": 0.0,
+      "body_chars": 3660,
+      "text_blocks": 23,
+      "classification": "native_text",
+      "native_reliable": true,
+      "ocr_candidate": false,
+      "structured_semantic_chars": 4373,
+      "structured_asset_items": 1,
+      "flags": []
+    }
+  ],
+  "ocr_mode": "off",
+  "ocr_enabled": false,
+  "ocr_regions_observable": false,
+  "section_removals": [
+    {
+      "item_id": "#/texts/0",
+      "page": 1,
+      "reason": "repeated_margin_furniture",
+      "text_preview": "2019 27th European Signal Processing Conference (EUSIPCO)"
+    },
+    {
+      "item_id": "#/texts/13",
+      "page": 2,
+      "reason": "repeated_margin_furniture",
+      "text_preview": "2019 27th European Signal Processing Conference (EUSIPCO)"
+    },
+    {
+      "item_id": "#/texts/45",
+      "page": 3,
+      "reason": "repeated_margin_furniture",
+      "text_preview": "2019 27th European Signal Processing Conference (EUSIPCO)"
+    },
+    {
+      "item_id": "#/texts/84",
+      "page": 4,
+      "reason": "repeated_margin_furniture",
+      "text_preview": "2019 27th European Signal Processing Conference (EUSIPCO)"
+    },
+    {
+      "item_id": "#/texts/98",
+      "page": 5,
+      "reason": "confirmed_bibliography_heading",
+      "text_preview": "REFERENCES"
+    },
+    {
+      "item_id": "#/texts/99",
+      "page": 5,
+      "reason": "bibliography_entry",
+      "text_preview": "[1] S. Ayazgok, C. Erdem, M. T. Ozturk, A. Orduyilmaz, and M. Serin, \"Automatic antenna scan type classification for next-generation electronic warfare receiver"
+    },
+    {
+      "item_id": "#/texts/100",
+      "page": 5,
+      "reason": "bibliography_entry",
+      "text_preview": "[2] F. G. Geroleo and M. Brandt-Pearce, \"Detection and estimation of lfmcw radar signals,\" IEEE Transactions on Aerospace and Electronic Systems, vol. 48, no. 1"
+    },
+    {
+      "item_id": "#/texts/101",
+      "page": 5,
+      "reason": "bibliography_entry",
+      "text_preview": "[3] G. Lopez-Risueno, J. Grajal, and O. Yeste-Ojeda, \"Atomic decomposition-based radar complex signal interception,\" IEE Proceedings - Radar, Sonar and Navigati"
+    },
+    {
+      "item_id": "#/texts/102",
+      "page": 5,
+      "reason": "bibliography_entry",
+      "text_preview": "[4] G. Lopez-Risueno and J. Grajal, \"Unknown signal detection via atomic decomposition,\" in Proceedings of the 11th IEEE Signal Processing Workshop on Statistic"
+    },
+    {
+      "item_id": "#/texts/103",
+      "page": 5,
+      "reason": "bibliography_entry",
+      "text_preview": "[5] G. Lopez Risueno and J. Grajal, \"Multiple signal detection and estimation using atomic decomposition and em,\" IEEE Transactions on Aerospace and Electronic "
+    },
+    {
+      "item_id": "#/texts/104",
+      "page": 5,
+      "reason": "bibliography_entry",
+      "text_preview": "[6] S. Jie, T. Xiao-ming, and H. You, \"Muti-channel digital lpi signal detector,\" in 2006 CIE International Conference on Radar, Oct 2006, pp. 1-4."
+    },
+    {
+      "item_id": "#/texts/105",
+      "page": 5,
+      "reason": "bibliography_entry",
+      "text_preview": "[7] G. Lopez-Risueno, J. Grajal, and A. Sanz-Osorio, \"Digital channelized receiver based on time-frequency analysis for signal interception,\" IEEE Transactions "
+    },
+    {
+      "item_id": "#/texts/106",
+      "page": 5,
+      "reason": "bibliography_entry",
+      "text_preview": "[8] C. Wang, J. Wang, and X. Zhang, \"Automatic radar waveform recognition based on time-frequency analysis and convolutional neural network,\" in 2017 IEEE Inter"
+    },
+    {
+      "item_id": "#/texts/107",
+      "page": 5,
+      "reason": "bibliography_entry",
+      "text_preview": "[9] M. Zhang, M. Diao, and L. Guo, \"Convolutional neural networks for automatic cognitive radio waveform recognition,\" IEEE Access, vol. 5, pp. 11 074-11 082, 2"
+    },
+    {
+      "item_id": "#/texts/108",
+      "page": 5,
+      "reason": "bibliography_entry",
+      "text_preview": "[10] and H. Gao and, \"Radar signal classification based on auto-correlation function and directed graphical model,\" in 2016 IEEE International Conference on Sig"
+    },
+    {
+      "item_id": "#/texts/109",
+      "page": 5,
+      "reason": "bibliography_entry",
+      "text_preview": "[11] Z. Yu, C. Chen, and W. Jin, \"Radar signal automatic classification based on pca,\" in 2009 WRI Global Congress on Intelligent Systems, vol. 3, May 2009, pp."
+    },
+    {
+      "item_id": "#/texts/110",
+      "page": 5,
+      "reason": "bibliography_entry",
+      "text_preview": "[12] R. Mingqiu, C. Jinyan, and Z. Yuanqing, \"Classification of radar signals using time-frequency transforms and fuzzy clustering,\" 05 2010."
+    },
+    {
+      "item_id": "#/texts/111",
+      "page": 5,
+      "reason": "bibliography_entry",
+      "text_preview": "[13] and and and, \"Radar emitter signal classification based on mutual information and fuzzy support vector machines,\" in 2008 9th International Conference on S"
+    },
+    {
+      "item_id": "#/texts/112",
+      "page": 5,
+      "reason": "bibliography_entry",
+      "text_preview": "[14] J. Lunden and V. Koivunen, \"Automatic radar waveform recognition,\" IEEE Journal of Selected Topics in Signal Processing, vol. 1, no. 1, pp. 124-136, June 2"
+    },
+    {
+      "item_id": "#/texts/91",
+      "page": 5,
+      "reason": "repeated_margin_furniture",
+      "text_preview": "2019 27th European Signal Processing Conference (EUSIPCO)"
+    }
+  ],
+  "bibliographies": [
+    {
+      "heading": "REFERENCES",
+      "heading_id": "#/texts/98",
+      "page": 5,
+      "scope": "document",
+      "native_heading_match": true,
+      "structured_heading": true,
+      "entry_count": 14,
+      "numbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "end_page": 5
+    }
+  ],
+  "section_warnings": [],
+  "appendices": [],
+  "reading_order_warnings": [],
+  "asset_warnings": [],
+  "chunk": {
+    "requested": "auto",
+    "page_cap": null,
+    "estimated_full_working_bytes": 91692769,
+    "heuristic_budget_bytes": 1610612736,
+    "available_ram_bytes": 23594889216,
+    "available_cuda_bytes_if_initialized": 7424770048,
+    "estimate_method": "page_pixels_at_scale_2_working_copies_plus_text_and_raster_density",
+    "reason": "within_estimated_budget",
+    "reused_ranges": 0,
+    "ranges": [
+      {
+        "start": 1,
+        "end": 5,
+        "ocr_enabled": false,
+        "ocr_reason": "manual_off",
+        "ocr_candidate_pages": [],
+        "bytes": 4586252,
+        "sha256": "59ea4a4910ed11a803c9f872f86455a9485c8fe31ad4ec6aa5b196c2cd7aa86c",
+        "timings": {
+          "runtime_import_seconds": 1.596800007064303e-05,
+          "model_initialization_seconds": 0.0,
+          "converter_reused": true,
+          "conversion_seconds": 8.896562144999962,
+          "checkpoint_export_seconds": 0.08901395700013381
+        },
+        "namespace": null
+      }
+    ],
+    "memory_retries": []
+  },
+  "chunk_boundary_warnings": [],
+  "html_used": false,
+  "gpt_api_used": false
+}

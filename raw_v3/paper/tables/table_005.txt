@@ -1,0 +1,12 @@
+TEST
+
+Train	Test	Accuracy
+-10 dB	-10 dB	68.27 %
+-10 dB	0 dB	65.49 %
+-10 dB	10 dB	59.44 %
+0 dB	-10 dB	38.58 %
+0 dB	0 dB	81.40 %
+0 dB	10 dB	77.57 %
+10 dB	-10 dB	15.67 %
+10 dB	0 dB	64.17 %
+10 dB	10 dB	93.73 %

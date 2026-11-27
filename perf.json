@@ -1,0 +1,536 @@
+{
+  "script_version": "3.0.0",
+  "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+  "python": "3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]",
+  "packages": {
+    "docling": "2.154.0",
+    "docling-slim": "2.154.0",
+    "docling-core": "2.108.0",
+    "docling-ibm-models": "4.0.5",
+    "docling-parse": "7.28.0",
+    "torch": "2.11.0+cu130",
+    "torchvision": "0.26.0+cu130",
+    "transformers": "5.20.2",
+    "PyMuPDF": "2.2",
+    "pylatexenc": "2.11",
+    "onnxruntime": "1.32.0",
+    "rapidocr": "3.10.0",
+    "psutil": "5.9.5"
+  },
+  "device": "cuda",
+  "threads": 4,
+  "cache_pages": 2,
+  "cache_mb": 64,
+  "document_concurrency": 1,
+  "requested_processing": {
+    "ocr": "off",
+    "document_type": "paper",
+    "chunk": "auto",
+    "chunk_pages": null
+  },
+  "measurements": "wall time; conversion includes all Docling stages, not pure GPU kernel time",
+  "documents": [
+    {
+      "source_pdf": "/kaggle/working/doc/document.pdf",
+      "output": "/kaggle/working/doc/raw_v3/document",
+      "status": "success",
+      "pdf_pages": 11,
+      "ranges_reused": 0,
+      "converter_reuses": 0,
+      "preflight_seconds": 0.10075382500008345,
+      "model_initialization_seconds": 9.787368971000205,
+      "runtime_import_seconds": 3.831810522000069,
+      "conversion_seconds": 31.90052234099994,
+      "checkpoint_export_seconds": 0.1273078879996774,
+      "retries": [],
+      "docling_total_seconds": 45.68635811299987,
+      "postprocessing_seconds": 9.104969111999935,
+      "export_validation_seconds": 0.026002876000120523,
+      "page_cache": {
+        "misses": 162,
+        "peak_retained_bytes": 10977910,
+        "evictions": 144,
+        "hits": 277
+      },
+      "quality_status": "review_required",
+      "document_profile": {
+        "requested": "paper",
+        "applied": "paper",
+        "reason": "manual_override"
+      },
+      "chunk": {
+        "requested": "auto",
+        "page_cap": null,
+        "estimated_full_working_bytes": 204231619,
+        "heuristic_budget_bytes": 1610612736,
+        "available_ram_bytes": 26219528192,
+        "available_cuda_bytes_if_initialized": null,
+        "estimate_method": "page_pixels_at_scale_2_working_copies_plus_text_and_raster_density",
+        "reason": "within_estimated_budget",
+        "reused_ranges": 0,
+        "ranges": [
+          {
+            "start": 1,
+            "end": 11,
+            "ocr_enabled": false,
+            "ocr_reason": "manual_off",
+            "ocr_candidate_pages": [],
+            "bytes": 12063495,
+            "sha256": "cfa4712d95a00b3ff787ac72b96856654b4c4cf6c31424ff7cc92912a2c478cb",
+            "timings": {
+              "runtime_import_seconds": 3.831810522000069,
+              "model_initialization_seconds": 9.787368971000205,
+              "converter_reused": false,
+              "conversion_seconds": 31.90052234099994,
+              "checkpoint_export_seconds": 0.1273078879996774
+            },
+            "namespace": null
+          }
+        ],
+        "memory_retries": []
+      },
+      "commit_verification_seconds": 0.0037061000000448985,
+      "memory": {
+        "rss_peak_bytes": 3472302080,
+        "rss_end_bytes": 3124772864,
+        "cuda_peak_allocated_bytes": 5324881920,
+        "cuda_peak_reserved_bytes": 8050966528
+      },
+      "total_seconds": 55.38702896300015,
+      "seconds_per_page": 5.0351844511818316
+    },
+    {
+      "source_pdf": "/kaggle/working/doc/medical_compression.pdf",
+      "output": "/kaggle/working/doc/raw_v3/medical_compression",
+      "status": "success",
+      "pdf_pages": 7,
+      "ranges_reused": 0,
+      "converter_reuses": 1,
+      "preflight_seconds": 0.05211616499991578,
+      "model_initialization_seconds": 0.0,
+      "runtime_import_seconds": 1.597999994373822e-05,
+      "conversion_seconds": 1.9953801860001477,
+      "checkpoint_export_seconds": 0.04783018900002389,
+      "retries": [],
+      "docling_total_seconds": 2.0618330810000316,
+      "postprocessing_seconds": 2.5994567650000135,
+      "export_validation_seconds": 0.01697306600021875,
+      "page_cache": {
+        "misses": 85,
+        "peak_retained_bytes": 6789892,
+        "evictions": 76,
+        "hits": 63
+      },
+      "quality_status": "review_required",
+      "document_profile": {
+        "requested": "paper",
+        "applied": "paper",
+        "reason": "manual_override"
+      },
+      "chunk": {
+        "requested": "auto",
+        "page_cap": null,
+        "estimated_full_working_bytes": 126338757,
+        "heuristic_budget_bytes": 1610612736,
+        "available_ram_bytes": 23808430080,
+        "available_cuda_bytes_if_initialized": 7424770048,
+        "estimate_method": "page_pixels_at_scale_2_working_copies_plus_text_and_raster_density",
+        "reason": "within_estimated_budget",
+        "reused_ranges": 0,
+        "ranges": [
+          {
+            "start": 1,
+            "end": 7,
+            "ocr_enabled": false,
+            "ocr_reason": "manual_off",
+            "ocr_candidate_pages": [],
+            "bytes": 4776720,
+            "sha256": "9e2f51abdf2f4cbe9ce8c59bba1f7145dee764239d7767b95e7f7a9fd43ed14a",
+            "timings": {
+              "runtime_import_seconds": 1.597999994373822e-05,
+              "model_initialization_seconds": 0.0,
+              "converter_reused": true,
+              "conversion_seconds": 1.9953801860001477,
+              "checkpoint_export_seconds": 0.04783018900002389
+            },
+            "namespace": null
+          }
+        ],
+        "memory_retries": []
+      },
+      "commit_verification_seconds": 0.0035980430000108754,
+      "memory": {
+        "rss_peak_bytes": 3377610752,
+        "rss_end_bytes": 3331698688,
+        "cuda_peak_allocated_bytes": 1432902144,
+        "cuda_peak_reserved_bytes": 8050966528
+      },
+      "total_seconds": 5.13342124199994,
+      "seconds_per_page": 0.7333458917142772
+    },
+    {
+      "source_pdf": "/kaggle/working/doc/paper.pdf",
+      "output": "/kaggle/working/doc/raw_v3/paper",
+      "status": "success",
+      "pdf_pages": 5,
+      "ranges_reused": 0,
+      "converter_reuses": 1,
+      "preflight_seconds": 0.05892522500016639,
+      "model_initialization_seconds": 0.0,
+      "runtime_import_seconds": 1.596800007064303e-05,
+      "conversion_seconds": 8.896562144999962,
+      "checkpoint_export_seconds": 0.08901395700013381,
+      "retries": [],
+      "docling_total_seconds": 9.003362294999988,
+      "postprocessing_seconds": 4.007327376000148,
+      "export_validation_seconds": 0.015029172999902585,
+      "page_cache": {
+        "misses": 99,
+        "peak_retained_bytes": 8564596,
+        "evictions": 85,
+        "hits": 465
+      },
+      "quality_status": "review_required",
+      "document_profile": {
+        "requested": "paper",
+        "applied": "paper",
+        "reason": "manual_override"
+      },
+      "chunk": {
+        "requested": "auto",
+        "page_cap": null,
+        "estimated_full_working_bytes": 91692769,
+        "heuristic_budget_bytes": 1610612736,
+        "available_ram_bytes": 23594889216,
+        "available_cuda_bytes_if_initialized": 7424770048,
+        "estimate_method": "page_pixels_at_scale_2_working_copies_plus_text_and_raster_density",
+        "reason": "within_estimated_budget",
+        "reused_ranges": 0,
+        "ranges": [
+          {
+            "start": 1,
+            "end": 5,
+            "ocr_enabled": false,
+            "ocr_reason": "manual_off",
+            "ocr_candidate_pages": [],
+            "bytes": 4586252,
+            "sha256": "59ea4a4910ed11a803c9f872f86455a9485c8fe31ad4ec6aa5b196c2cd7aa86c",
+            "timings": {
+              "runtime_import_seconds": 1.596800007064303e-05,
+              "model_initialization_seconds": 0.0,
+              "converter_reused": true,
+              "conversion_seconds": 8.896562144999962,
+              "checkpoint_export_seconds": 0.08901395700013381
+            },
+            "namespace": null
+          }
+        ],
+        "memory_retries": []
+      },
+      "commit_verification_seconds": 0.0032875520000743563,
+      "memory": {
+        "rss_peak_bytes": 3499773952,
+        "rss_end_bytes": 3452706816,
+        "cuda_peak_allocated_bytes": 1780311040,
+        "cuda_peak_reserved_bytes": 8050966528
+      },
+      "total_seconds": 13.471111630999985,
+      "seconds_per_page": 2.694222326199997
+    },
+    {
+      "source_pdf": "/kaggle/working/doc/single_column.pdf",
+      "output": "/kaggle/working/doc/raw_v3/single_column",
+      "status": "success",
+      "pdf_pages": 29,
+      "ranges_reused": 0,
+      "converter_reuses": 1,
+      "preflight_seconds": 0.24610982899980627,
+      "model_initialization_seconds": 0.0,
+      "runtime_import_seconds": 2.0102000007682364e-05,
+      "conversion_seconds": 217.4381609139998,
+      "checkpoint_export_seconds": 0.20952485300017543,
+      "retries": [],
+      "docling_total_seconds": 217.69532103999995,
+      "postprocessing_seconds": 17.54373907299987,
+      "export_validation_seconds": 0.02684911600022133,
+      "page_cache": {
+        "misses": 747,
+        "peak_retained_bytes": 9667964,
+        "evictions": 659,
+        "hits": 598
+      },
+      "quality_status": "review_required",
+      "document_profile": {
+        "requested": "paper",
+        "applied": "paper",
+        "reason": "manual_override"
+      },
+      "chunk": {
+        "requested": "auto",
+        "page_cap": null,
+        "estimated_full_working_bytes": 512190464,
+        "heuristic_budget_bytes": 1610612736,
+        "available_ram_bytes": 23468580864,
+        "available_cuda_bytes_if_initialized": 7422672896,
+        "estimate_method": "page_pixels_at_scale_2_working_copies_plus_text_and_raster_density",
+        "reason": "within_estimated_budget",
+        "reused_ranges": 0,
+        "ranges": [
+          {
+            "start": 1,
+            "end": 29,
+            "ocr_enabled": false,
+            "ocr_reason": "manual_off",
+            "ocr_candidate_pages": [],
+            "bytes": 16077342,
+            "sha256": "07d1f0c12210c69cb9a6b86c64a080e0e8cc157d2d52ce0205f44c0e2a926009",
+            "timings": {
+              "runtime_import_seconds": 2.0102000007682364e-05,
+              "model_initialization_seconds": 0.0,
+              "converter_reused": true,
+              "conversion_seconds": 217.4381609139998,
+              "checkpoint_export_seconds": 0.20952485300017543
+            },
+            "namespace": null
+          }
+        ],
+        "memory_retries": []
+      },
+      "commit_verification_seconds": 0.003196495000111099,
+      "memory": {
+        "rss_peak_bytes": 4712517632,
+        "rss_end_bytes": 4151754752,
+        "cuda_peak_allocated_bytes": 5324881920,
+        "cuda_peak_reserved_bytes": 8055160832
+      },
+      "total_seconds": 235.95148742600009,
+      "seconds_per_page": 8.13625818710345
+    }
+  ],
+  "summary": {
+    "seconds": 310.34064055,
+    "counts": {
+      "success": 4
+    },
+    "processed_pages": 52,
+    "processed_seconds_per_page": 5.960443255038465,
+    "phase_totals_seconds": {
+      "model_initialization_seconds": 9.787368971000205,
+      "conversion_seconds": 260.23062558599986,
+      "postprocessing_seconds": 33.25549232599997,
+      "export_validation_seconds": 0.08485423100046319
+    }
+  },
+  "effective_pipeline_options": {
+    "False": {
+      "document_timeout": null,
+      "accelerator_options": {
+        "num_threads": 4,
+        "device": "cuda",
+        "cuda_use_flash_attention2": false
+      },
+      "enable_remote_services": false,
+      "allow_external_plugins": false,
+      "artifacts_path": null,
+      "do_picture_classification": false,
+      "picture_classification_options": {
+        "engine_options": {
+          "engine_type": "transformers",
+          "top_k": null
+        },
+        "model_spec": {
+          "name": "document_figure_classifier_v2",
+          "repo_id": "docling-project/DocumentFigureClassifier-v2.5",
+          "revision": "main",
+          "engine_overrides": {}
+        }
+      },
+      "do_picture_description": false,
+      "picture_description_options": {
+        "batch_size": 8,
+        "scale": 2.0,
+        "picture_area_threshold": 0.05,
+        "classification_allow": null,
+        "classification_deny": null,
+        "classification_min_confidence": 0.0
+      },
+      "do_chart_extraction": false,
+      "chart_extraction_options": {
+        "engine_options": {
+          "engine_type": "auto_inline",
+          "prefer_vllm": false,
+          "trust_remote_code": false
+        },
+        "model_spec": {
+          "name": "Granite-Vision-4.1-4B",
+          "default_repo_id": "ibm-granite/granite-vision-4.1-4b",
+          "revision": "dd48e97503de471803850df70843cf9eb5da8712",
+          "prompt": "<chart2csv>",
+          "response_format": "plaintext",
+          "supported_engines": [
+            "mlx",
+            "api_lmstudio",
+            "transformers",
+            "api_ollama",
+            "api_openai"
+          ],
+          "engine_overrides": {
+            "transformers": {
+              "repo_id": null,
+              "revision": null,
+              "torch_dtype": "bfloat16",
+              "min_engine_version": null,
+              "extra_config": {
+                "transformers_model_type": "automodel-imagetexttotext"
+              }
+            },
+            "mlx": {
+              "repo_id": null,
+              "revision": null,
+              "torch_dtype": null,
+              "min_engine_version": "0.7.0",
+              "extra_config": {}
+            }
+          },
+          "api_overrides": {
+            "api_lmstudio": {
+              "params": {
+                "model": "granite-vision-4.1-4b"
+              }
+            },
+            "api_ollama": {
+              "params": {
+                "model": "granite-vision-4.1-4b"
+              }
+            },
+            "api_openai": {
+              "params": {
+                "model": "granite-vision-4.1-4b"
+              }
+            }
+          },
+          "trust_remote_code": true,
+          "stop_strings": [],
+          "temperature": 0.0,
+          "max_new_tokens": 4096,
+          "extra_generation_config": {}
+        },
+        "chart2csv": true,
+        "chart2summary": false,
+        "chart2code": false,
+        "scale": 4.0,
+        "output_format": "granite_vision_charts",
+        "use_natural_language_prompts": false
+      },
+      "do_media_conversion": false,
+      "keep_media": false,
+      "media_asr_options": {
+        "kind": "inline_model_options",
+        "repo_id": "tiny",
+        "verbose": true,
+        "timestamps": true,
+        "temperature": 0.0,
+        "max_new_tokens": 256,
+        "max_time_chunk": 30.0,
+        "torch_dtype": null,
+        "supported_devices": [
+          "cpu",
+          "cuda"
+        ]
+      },
+      "images_scale": 2.0,
+      "generate_page_images": true,
+      "generate_picture_images": true,
+      "do_table_structure": true,
+      "extract_form_fields": false,
+      "do_ocr": false,
+      "do_code_enrichment": false,
+      "do_formula_enrichment": true,
+      "force_backend_text": false,
+      "table_structure_options": {},
+      "ocr_options": {
+        "mode": "default",
+        "lang": [],
+        "scale": 3.0,
+        "replace_broken_text_layer": false,
+        "force_full_page_ocr": false
+      },
+      "layout_options": {
+        "keep_empty_clusters": false,
+        "skip_cell_assignment": false,
+        "create_orphan_clusters": true
+      },
+      "code_formula_options": {
+        "engine_options": {
+          "engine_type": "auto_inline",
+          "prefer_vllm": false,
+          "trust_remote_code": false
+        },
+        "model_spec": {
+          "name": "CodeFormulaV2",
+          "default_repo_id": "docling-project/CodeFormulaV2",
+          "revision": "main",
+          "prompt": "",
+          "response_format": "plaintext",
+          "supported_engines": null,
+          "engine_overrides": {
+            "transformers": {
+              "repo_id": null,
+              "revision": null,
+              "torch_dtype": null,
+              "min_engine_version": null,
+              "extra_config": {
+                "transformers_model_type": "automodel-imagetexttotext",
+                "extra_generation_config": {
+                  "skip_special_tokens": false
+                },
+                "torch_dtype": "bfloat16"
+              }
+            }
+          },
+          "api_overrides": {},
+          "trust_remote_code": false,
+          "stop_strings": [
+            "</doctag>",
+            "<end_of_utterance>"
+          ],
+          "temperature": 0.0,
+          "max_new_tokens": 4096,
+          "extra_generation_config": {}
+        },
+        "scale": 2.0,
+        "max_size": null,
+        "extract_code": true,
+        "extract_formulas": true,
+        "expansion_factor": 0.0,
+        "stop_on_repetition": true
+      },
+      "use_embedded_picture_images": false,
+      "generate_table_images": false,
+      "generate_parsed_pages": false,
+      "use_reading_order_separators": true,
+      "heading_hierarchy_options": {
+        "enabled": false,
+        "use_bookmarks": true,
+        "use_numbering": true,
+        "use_style": true,
+        "use_font_style": true,
+        "style_size_tolerance": 0.05,
+        "numbering_schemes": null,
+        "numbering_keywords": {},
+        "numbering_number_words": [],
+        "max_level": 6,
+        "bookmark_match_threshold": 0.8
+      },
+      "script_position_options": {
+        "enabled": false
+      },
+      "ocr_batch_size": 4,
+      "layout_batch_size": 4,
+      "table_batch_size": 4,
+      "batch_polling_interval_seconds": 0.5,
+      "queue_max_size": 100,
+      "stage_shutdown_timeout_seconds": 15.0
+    }
+  }
+}

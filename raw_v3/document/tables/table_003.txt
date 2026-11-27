@@ -1,0 +1,9 @@
+TABLE III COMPARISON AMONG THE RESULTS PRODUCED BY DIFFERENT METHODS
+
+Method	Avg SINR↑	Mid SINR↑	Time ↓
+Wavelet Denoising [15]	9.13 dB	10.04 dB	1.28 ms
+ANC [16]	10.24 dB	10.61 dB	1.14 ms
+Attention BiGRU [24]	20.68 dB	21.32 dB	211.16 ms
+Complex-Valued CNN [26]	21.49 dB	22.67 dB	6.83 ms
+RIMformer (N=5)	23.12 dB	23.69 dB	14.46 ms
+RIMformer (N=7)	24.25 dB	24.84 dB	19.37 ms

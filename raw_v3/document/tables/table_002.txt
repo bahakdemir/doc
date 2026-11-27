@@ -1,0 +1,30 @@
+TABLE II RESULTS OF ABLATION STUDIES
+
+Model	Epochs	Training Loss *	MSE (e-5) *	Avg SINR (dB)
+RIMformer	100	0.036	4.001	5.462
+RIMformer	200	0.024	2.163	21.944
+RIMformer	300	0.016	2.362	22.399
+RIMformer	400	0.015	2.139	23.348
+RIMformer	500	0.014	1.879	23.878
+RIMformer Dual Attention	100	0.048	5.895	-2.250
+RIMformer Dual Attention	200	0.035	3.841	6.131
+-	300	0.029	3.673	6.394
+RIMformer Dual Attention	400	0.023	3.039	14.770
+RIMformer Dual Attention	500	0.022	2.888	15.924
+RIMformer Conv Block	100	0.037	3.984	4.427
+RIMformer Conv Block	200	0.023	2.154	21.529
+-	300	0.021	2.098	21.613
+RIMformer Conv Block	400	0.017	1.882	22.698
+RIMformer Conv Block	500	0.015	2.014	22.763
+RIMformer Dual Attention Conv Block	100	0.034	3.967	12.623
+RIMformer Dual Attention Conv Block	200	0.026	3.402	12.279
+-	300	0.024	3.343	14.017
+-	400	0.021	3.638	14.132
+RIMformer Dual Attention Conv Block	500	0.020	3.511	14.410
+RIMformer - LT &F	100	-	2.916	18.226
+	200	-	2.394	19.843
+	300	-	1.955	22.071
+	400	-	2.202	22.057
+	500	-	2.717	20.072
+
+Notes: * To avoid the effect of utilizing the magnitudes of the values, their normalized values are used for the calculations.

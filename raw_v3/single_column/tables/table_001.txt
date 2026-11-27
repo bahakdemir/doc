@@ -1,0 +1,14 @@
+Table 1. Assumptions of the main results. Conditionally independent: given the regime path, the observations are independent with Ys ∼ FEs . Rare switches: the switching probabilities tend to zero with fixed ratios.
+
+Result	Switching	Observations	Validity
+Proposition 3.1	Markov	sub-Gaussian residuals (Assumption 2.1)	every m
+Theorem 3.2(i)	stationary, two regimes	conditionally independent, ordered	every m
+Theorem 3.2(ii)	Markov, two regimes	conditionally independent, unordered	every m
+Corollary 3.3(iii)	Markov, two regimes	as above, exponential moments	rare switches
+Proposition 3.4	symmetric Markov	Assumption 2.1, Gaussian for equality	rare switches
+Proposition 3.5	symmetric Markov	Assumption 2.1	rare switches
+Proposition 3.6	symmetric Markov	Assumption 2.1	every m
+Theorem 4.1	stationary, Markov in (ii)	conditionally independent	every m
+Proposition 4.2	–	finite variances, Gaussian for the expansion	m →∞
+Corollary 4.3(ii)	Markov	conditionally independent, exponential moments	rare switches
+Propositions 5.1, 5.2	Markov	increments of the reflected walk	every m
